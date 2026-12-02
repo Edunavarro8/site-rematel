@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rematel Segurança Eletrônica</title>
+<meta name="description" content="Rematel Segurança Eletrônica, em Jales/SP: câmeras, alarmes, venda, comodato e assistência técnica. Abra seu chamado técnico pelo site.">
+<meta property="og:title" content="Rematel Segurança Eletrônica">
+<meta property="og:description" content="Câmeras, alarmes, venda, comodato e assistência técnica em Jales/SP.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE institutional and premium: a 40-year regional reference in technology and security
+   IDEA the brand in black and gold, like a high-end security control room
+   PICTURE a gold-trimmed dome camera at the centre of a network of connected devices, with a slow scan sweep
+   COLOUR near-black ground with a faint gold grid, gold gradient highlights, logo red only on the camera LED
+   TYPE Archivo light + Archivo wide 800 for the title, Archivo for text
+   LAYOUT hero: text left, illustration right; phone stacks text, buttons, illustration */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0e0c);--ink:light-dark(#141210,#f3eee3);--mute:light-dark(#5a5346,#bfb5a0);--line:light-dark(#e8e0cd,#2e2a22);--panel:light-dark(#f8f4ea,#1a1814);--gold:#d4a62a;--gold2:#f0c75e;--red:#d7182a;--black:#0f0e0c;--wa:#1f9d55}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+h1,h2,h3{font-stretch:112%;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+h3{font-size:20px;margin-bottom:8px}
+p{margin:0 0 12px}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--gold)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-stretch:120%;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.logo img{height:30px;width:auto;display:block}
+.lg-l{display:none!important}
+:root[data-theme=dark] .lg-d{display:none!important}
+:root[data-theme=dark] .lg-l{display:block!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-d{display:none!important}:root:not([data-theme=light]) .lg-l{display:block!important}}
+.flogo{height:26px;width:auto;display:block;margin-bottom:10px}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto}
+.links a{text-decoration:none;font-weight:600;padding:8px 0}
+.links a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.btn.wa:hover{background:#177a42;border-color:#177a42}
+.btn svg{width:22px;height:22px;flex:none}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero{position:relative;overflow:hidden;background:#0a0908;color:#f3eee3}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(212,166,42,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(212,166,42,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%)}
+.hero::after{content:"";position:absolute;width:780px;height:780px;right:-200px;top:-260px;background:radial-gradient(circle,rgba(212,166,42,.20),transparent 62%);pointer-events:none}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(24px,5vw,80px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 26px;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--gold2)}
+.eyebrow span{white-space:nowrap}
+.eyebrow i{width:1px;height:14px;background:rgba(240,199,94,.5)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.02;margin:0 0 22px;color:#fff;font-weight:300;font-stretch:108%}
+.hero h1 b{display:block;font-weight:800;background:linear-gradient(90deg,#f6d77a,#d4a62a 60%,#b8871a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:clamp(18px,1.6vw,20px);line-height:1.5;color:#efe7d6;max-width:34em;margin-bottom:12px}
+.hero .desc{font-size:16px;color:#a99f8b;max-width:36em;margin-bottom:32px}
+.btn.gold{background:linear-gradient(180deg,#f0c75e,#d4a62a);border-color:#d4a62a;color:#141210}
+.btn.gold:hover{background:#f6d77a;color:#141210;border-color:#f6d77a}
+.btn.ghost{background:transparent;color:#f3eee3;border-color:rgba(240,199,94,.55)}
+.btn.ghost:hover{background:rgba(240,199,94,.12);color:#fff;border-color:var(--gold2)}
+.btn.gold svg{color:#141210}
+.years{display:flex;align-items:center;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(212,166,42,.25)}
+.years strong{font-size:clamp(44px,5vw,60px);font-weight:800;font-stretch:112%;line-height:1;color:var(--gold2)}
+.years span{font-size:15px;line-height:1.35;color:#cfc5b0}
+.art{position:relative;aspect-ratio:1/1;max-width:540px;width:100%;justify-self:end}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.sweep{transform-origin:270px 270px;animation:spin 14s linear infinite}
+.pulse{animation:pulse 3s ease-in-out infinite}
+.pulse:nth-of-type(2n){animation-delay:1.2s}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.rise.d1{animation-delay:.1s}.rise.d2{animation-delay:.2s}.rise.d3{animation-delay:.3s}.rise.d4{animation-delay:.4s}.rise.d5{animation-delay:.5s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.strip{background:var(--gold);color:#141210}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:10px 32px;padding:16px max(5vw,16px);font-weight:700}
+.svc{background:#0f0e0c;color:#f3eee3;position:relative}
+.svc .kicker{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--gold2)}
+.svc .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.svc h2{color:#fff;font-size:clamp(30px,4vw,46px);font-weight:300;font-stretch:108%;max-width:18em}
+.svc h2 b{font-weight:800;color:var(--gold2)}
+.svc .lead{color:#b9af9b;max-width:44em}
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.g{position:relative;display:flex;flex-direction:column;padding:28px;background:linear-gradient(180deg,#191712,#121110);border:1px solid rgba(212,166,42,.22);transition:border-color .3s,transform .3s,box-shadow .3s}
+.g::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:linear-gradient(90deg,var(--gold),transparent);opacity:0;transition:opacity .3s}
+.g:hover{border-color:rgba(240,199,94,.6);transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(212,166,42,.45)}
+.g:hover::before{opacity:1}
+.g h3{color:#fff;font-size:20px;margin:0 0 14px}
+@media(min-width:641px){.g h3{min-height:2.1em}}
+.g ul{margin:0 0 20px;padding:0;list-style:none}
+.g li{padding:7px 0 7px 22px;position:relative;color:#cfc5b0;border-top:1px solid rgba(212,166,42,.1)}
+.g li::before{content:"";position:absolute;left:2px;top:16px;width:7px;height:7px;transform:rotate(45deg);background:var(--gold)}
+.g .ic{display:grid;place-items:center;width:56px;height:56px;margin-bottom:20px;border:1px solid rgba(240,199,94,.45);color:var(--gold2)}
+.g .ic svg{width:30px;height:30px}
+.g .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;color:var(--gold2);text-decoration:none}
+.g .go:hover{color:#fff}
+.svc-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(212,166,42,.22)}
+.svc-cta p{margin:0;color:#e9e0cc;font-size:18px}
+@media(max-width:1000px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.groups{grid-template-columns:minmax(0,1fr)}.g{padding:22px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.sale{background:var(--panel)}
+.sale .kicker{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.12em;color:light-dark(#9a7414,var(--gold2))}
+.sale .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.sale h2{font-size:clamp(30px,4vw,46px);font-weight:300;font-stretch:108%}
+.sale h2 b{font-weight:800}
+.sale-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px clamp(24px,5vw,72px);align-items:end}
+.difs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.difs li{display:flex;align-items:center;gap:14px;padding:14px 18px;background:var(--bg);border:1px solid var(--line);font-weight:700}
+.difs svg{width:26px;height:26px;flex:none;color:var(--gold)}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.pc{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.pc:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 20px 40px -24px rgba(20,18,16,.55)}
+.pc .shot{position:relative;aspect-ratio:16/10;background:radial-gradient(ellipse at 50% 35%,#34312b,#141311 75%);overflow:hidden}
+.pc .shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.7}
+.pc .shot svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .shot svg{transform:scale(1.05)}
+.pc .body{display:flex;flex-direction:column;flex:1;padding:22px 22px 18px}
+.pc h3{font-size:19px;margin:0 0 8px}
+.pc p{color:var(--mute);margin:0 0 16px;font-size:15px}
+.pc .go{margin-top:auto;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);padding-top:12px}
+.pc .go svg{width:20px;height:20px;color:var(--wa)}
+.pc .go:hover{color:light-dark(#9a7414,var(--gold2))}
+.sale .note{margin-top:20px}
+@media(max-width:1000px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.sale-head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.prods{grid-template-columns:minmax(0,1fr)}}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.comod{position:relative;overflow:hidden;background:linear-gradient(160deg,#0a0908 0%,#1d1c1a 55%,#0a0908 100%);color:#f3eee3}
+.comod::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(212,166,42,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(212,166,42,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 75% 30%,#000 15%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 75% 30%,#000 15%,transparent 70%);pointer-events:none}
+.comod .wrap{position:relative;z-index:1}
+.cm-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px clamp(24px,5vw,72px);align-items:center}
+.comod .kicker{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 18px;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--gold2)}
+.comod .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.comod h2{font-size:clamp(32px,4.2vw,50px);font-weight:300;font-stretch:108%;color:#fff;margin-bottom:18px}
+.comod h2 b{display:block;font-weight:800;background:linear-gradient(90deg,#f6d77a,#d4a62a 60%,#b8871a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.comod .sub{font-size:clamp(18px,1.6vw,20px);color:#efe7d6;margin-bottom:12px;max-width:34em}
+.comod .desc{color:#aaa190;max-width:38em;margin-bottom:28px}
+.cm-act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.cm-exp{display:flex;align-items:center;gap:12px;color:#cfc5b0;font-size:14px;line-height:1.35}
+.cm-exp strong{font-size:34px;font-weight:800;font-stretch:112%;color:var(--gold2);line-height:1}
+.btn.shine{position:relative;overflow:hidden;border-radius:10px}
+.btn.shine::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+.cm-art{width:100%;max-width:540px;justify-self:end;aspect-ratio:52/30}
+.cm-art svg{width:100%;height:100%;display:block}
+.sig{fill:none;stroke:#f0c75e;stroke-width:2.5;stroke-linecap:round;opacity:0;animation:sig 3.2s ease-out infinite}
+.sig.s2{animation-delay:.5s}.sig.s3{animation-delay:1s}
+@keyframes sig{0%{opacity:0}25%{opacity:.95}70%,100%{opacity:0}}
+.pkt{fill:#f6d77a;offset-path:path("M150 120 C 230 40, 300 40, 372 112");animation:pkt 3.2s ease-in-out infinite}
+.pkt.p2{animation-delay:1.6s}
+@keyframes pkt{0%{offset-distance:0%;opacity:0}15%{opacity:1}85%{opacity:1}100%{offset-distance:100%;opacity:0}}
+.rec{animation:blink 2s steps(1) infinite}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(96px)}}
+.bens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:clamp(40px,5vw,64px)}
+.bc{position:relative;border-radius:14px;padding:1px;background:conic-gradient(from var(--a),rgba(212,166,42,.28) 0deg 250deg,#f6d77a 290deg,rgba(212,166,42,.28) 330deg);animation:edge 9s linear infinite;transition:transform .35s,box-shadow .35s}
+.bc:nth-child(2){animation-delay:-2.2s}.bc:nth-child(3){animation-delay:-4.5s}.bc:nth-child(4){animation-delay:-6.7s}
+@keyframes edge{to{--a:360deg}}
+.bc .in{height:100%;border-radius:13px;padding:26px 24px;background:linear-gradient(180deg,#1b1a17,#121110)}
+.bc:hover{transform:translateY(-5px);box-shadow:0 0 0 1px rgba(240,199,94,.5),0 20px 44px -18px rgba(212,166,42,.55)}
+.bc .ico{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;margin-bottom:18px;background:rgba(212,166,42,.1);border:1px solid rgba(240,199,94,.4);color:var(--gold2)}
+.bc .ico svg{width:28px;height:28px}
+.bc h3{font-size:19px;color:#fff;margin:0 0 10px}
+.bc p{margin:0;color:#b9b09d;font-size:15px}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+.js .bc.rv.on:hover,.bc:hover{transform:translateY(-5px)}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+@media(max-width:1000px){.bens{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.cm-top{grid-template-columns:minmax(0,1fr)}.cm-art{justify-self:center;max-width:420px}}
+@media(max-width:600px){.bens{grid-template-columns:minmax(0,1fr)}.cm-act .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.bc,.sig,.pkt,.rec,.scan,.btn.shine::after{animation:none}.sig{opacity:.8}.pkt{display:none}.js .rv{opacity:1;transform:none;transition:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.chips li{padding:8px 14px;background:var(--bg);border:1px solid var(--line);font-weight:600}
+.how{position:relative;overflow:hidden;background:linear-gradient(180deg,#141311,#0c0b0a);color:#f3eee3;border-top:1px solid rgba(212,166,42,.35)}
+.how::before{content:"";position:absolute;left:50%;top:-240px;width:900px;height:480px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(212,166,42,.14),transparent 65%);pointer-events:none}
+.how .wrap{position:relative}
+.how-head{text-align:center;max-width:760px;margin:0 auto}
+.how .kicker{display:inline-flex;align-items:center;gap:12px;margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--gold2)}
+.how .kicker::before,.how .kicker::after{content:"";width:28px;height:2px;background:var(--gold)}
+.how h2{font-size:clamp(30px,4vw,46px);font-weight:300;font-stretch:108%;color:#fff;margin-bottom:16px}
+.how h2 b{font-weight:800;background:linear-gradient(90deg,#f6d77a,#d4a62a 60%,#b8871a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.how .lead{color:#b9b09d;margin:0 auto}
+.flow{position:relative;list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.flow::before,.flow::after{content:"";position:absolute;left:12.5%;right:12.5%;top:35px;height:2px;background:rgba(212,166,42,.22)}
+.flow::after{background:linear-gradient(90deg,#8a6512,#f6d77a,#d4a62a);transform-origin:left;transition:transform 1.8s cubic-bezier(.4,0,.2,1) .3s}
+.js .flow:not(.on)::after{transform:scaleX(0)}
+.st{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.num{position:relative;z-index:1;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a2721,#0e0d0b);border:1.5px solid var(--gold);font-size:26px;font-weight:800;font-stretch:112%;color:var(--gold2);box-shadow:0 0 0 6px #121110,0 0 0 7px rgba(212,166,42,.25);margin-bottom:24px;animation:halo 4.8s ease-in-out infinite}
+.st:nth-child(2) .num{animation-delay:1.2s}.st:nth-child(3) .num{animation-delay:2.4s}.st:nth-child(4) .num{animation-delay:3.6s}
+@keyframes halo{0%,70%,100%{box-shadow:0 0 0 6px #121110,0 0 0 7px rgba(212,166,42,.25)}35%{box-shadow:0 0 0 6px #121110,0 0 0 7px rgba(240,199,94,.7),0 0 26px 4px rgba(212,166,42,.35)}}
+.scard{flex:1;width:100%;padding:28px 24px 26px;border-radius:14px;background:linear-gradient(180deg,#1c1a17,#131210);border:1px solid rgba(212,166,42,.22);transition:transform .35s,border-color .35s,box-shadow .35s}
+.st:hover .scard{transform:translateY(-5px);border-color:rgba(240,199,94,.6);box-shadow:0 20px 44px -22px rgba(212,166,42,.55)}
+.scard .ico{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:12px;margin-bottom:16px;background:rgba(212,166,42,.1);border:1px solid rgba(240,199,94,.35);color:var(--gold2)}
+.scard .ico svg{width:24px;height:24px}
+.scard h3{font-size:19px;color:#fff;margin:0 0 10px}
+.scard p{margin:0;color:#b9b09d;font-size:15px}
+.how-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px;margin-top:clamp(36px,4vw,52px);text-align:center}
+.how-cta p{margin:0;color:#e9e0cc;font-size:17px}
+.how .btn{border-radius:10px}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.flow::before,.flow::after{display:none}}
+@media(max-width:600px){.flow{grid-template-columns:minmax(0,1fr);row-gap:20px}.flow::before,.flow::after{display:block;left:35px;right:auto;top:36px;bottom:36px;width:2px;height:auto}.flow::after{transform-origin:top}.js .flow:not(.on)::after{transform:scaleY(0)}.st{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:start;text-align:left}.num{margin:0}.how .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.num{animation:none}.flow::after{transition:none;transform:none!important}}
+.area{background:linear-gradient(180deg,light-dark(#fbf9f4,#14130f),light-dark(#f3eee3,#100f0c));border-top:1px solid var(--line)}
+.area-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:36px clamp(28px,5vw,72px);align-items:center}
+.area .kicker{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.12em;color:light-dark(#9a7414,var(--gold2))}
+.area .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.area h2{font-size:clamp(30px,4vw,46px);font-weight:300;font-stretch:108%;margin-bottom:18px}
+.area h2 b{font-weight:800}
+.area .lead{margin-bottom:14px}
+.area-cta{margin-top:28px;padding:24px;border-radius:16px;background:var(--bg);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);box-shadow:0 14px 34px -24px rgba(20,18,16,.45)}
+.area-cta h3{font-size:20px;margin:0 0 8px}
+.area-cta p{color:var(--mute);margin:0 0 18px}
+.area-cta .btn{border-radius:10px}
+.mapcard{position:relative;border-radius:20px;overflow:hidden;background:var(--bg);border:1px solid var(--line);box-shadow:0 30px 60px -34px rgba(20,18,16,.55),0 0 0 6px color-mix(in srgb,var(--gold) 10%,transparent)}
+.rmap{display:block;width:100%;height:auto}
+.m-bg{fill:light-dark(#f7f4ec,#1a1915)}
+.m-grat path{stroke:light-dark(#e6dfcf,#2a2822);stroke-width:1}
+.m-river{fill:none;stroke:light-dark(#c9ced2,#36393d);stroke-width:5;stroke-linecap:round}
+.m-river.wide{stroke-width:9}.m-river.thin{stroke-width:3}
+.m-road{fill:none;stroke:light-dark(#b9b2a3,#4a463e);stroke-width:1.6;stroke-dasharray:6 4}
+.m-state{font:600 11px Archivo,sans-serif;letter-spacing:.3em;fill:light-dark(#a9a293,#5d584e)}
+.m-water{font:italic 11px Archivo,sans-serif;fill:light-dark(#8e959a,#6c7176)}
+.ray{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-dasharray:18 300;opacity:.95;animation:ray 4.5s cubic-bezier(.4,0,.6,1) infinite}
+.rays::before{content:""}
+@keyframes ray{from{stroke-dashoffset:0}to{stroke-dashoffset:-318}}
+.town circle{fill:light-dark(#fff,#1a1915);stroke:light-dark(#141210,#d9cfb8);stroke-width:2}
+.town text{font:600 12px Archivo,sans-serif;fill:light-dark(#3b3630,#d9cfb8);paint-order:stroke;stroke:light-dark(#f7f4ec,#1a1915);stroke-width:4px}
+.hq-tag{fill:#141210}
+.hq-txt{font:700 12px Archivo,sans-serif;fill:#f0c75e}
+.pulse-ring{fill:none;stroke:#d4a62a;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ping 2.8s ease-out infinite}
+.pulse-ring.r2{animation-delay:1.4s}
+@keyframes ping{0%{transform:scale(1);opacity:.85}100%{transform:scale(4.2);opacity:0}}
+.m-north path{fill:var(--gold)}.m-north text{font:700 11px Archivo,sans-serif;fill:light-dark(#3b3630,#d9cfb8)}
+@media(max-width:900px){.area-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.town text{font-size:13px}.area-cta .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.ray{animation:none!important;stroke-dasharray:none!important;opacity:.35}.pulse-ring{animation:none;opacity:.4;transform:scale(2)}}
+.contact{position:relative;overflow:hidden;background:linear-gradient(165deg,#0b0a09,#1c1b18 55%,#0b0a09);color:#f3eee3;border-top:1px solid rgba(212,166,42,.35)}
+.contact::before{content:"";position:absolute;right:-220px;bottom:-260px;width:760px;height:760px;background:radial-gradient(circle,rgba(212,166,42,.13),transparent 62%);pointer-events:none}
+.contact .wrap{position:relative}
+.ct-head{max-width:760px;margin-bottom:clamp(32px,4vw,48px)}
+.contact .kicker{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--gold2)}
+.contact .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.contact h2{font-size:clamp(30px,4vw,46px);font-weight:300;font-stretch:108%;color:#fff;margin-bottom:16px}
+.contact h2 b{font-weight:800;background:linear-gradient(90deg,#f6d77a,#d4a62a 60%,#b8871a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact .lead{color:#b9b09d}
+.ct-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:stretch}
+.ct-card{display:flex;flex-direction:column;border-radius:18px;padding:clamp(22px,3vw,32px);background:linear-gradient(180deg,#1c1a17,#121110);border:1px solid rgba(212,166,42,.28)}
+.status{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:700;margin-bottom:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#cfc5b0}
+.status i{position:relative;width:10px;height:10px;border-radius:50%;background:#8a857b}
+.status.open{color:#b8f0cc;border-color:rgba(63,209,122,.4);background:rgba(63,209,122,.08)}
+.status.open i{background:#3fd17a}
+.status.open i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#3fd17a;animation:sping 2s ease-out infinite}
+@keyframes sping{from{transform:scale(1);opacity:.7}to{transform:scale(2.8);opacity:0}}
+.chan{list-style:none;padding:0}
+.chan li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-top:1px solid rgba(212,166,42,.14)}
+.chan li:first-child{border-top:0;padding-top:0}
+.chan .ci{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:rgba(212,166,42,.1);border:1px solid rgba(240,199,94,.35);color:var(--gold2);transition:background .3s,transform .3s}
+.chan .ci svg{width:22px;height:22px}
+.chan li:hover .ci{background:rgba(212,166,42,.2)}
+.chan li:hover .ci.ring svg{animation:ring .6s ease-in-out 2}
+.chan li:hover .ci.mail svg{animation:lift .5s ease-in-out 2 alternate}
+.chan li:hover .ci.chat svg{animation:pop .5s ease-in-out}
+@keyframes ring{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+@keyframes lift{to{transform:translateY(-3px)}}
+@keyframes pop{50%{transform:scale(1.2)}}
+.chan small{display:block;font-size:13px;color:#958c79;margin-bottom:2px}
+.chan a,.chan span.v{font-weight:700;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.chan a:hover{color:var(--gold2)}
+.hours{display:grid;grid-template-columns:minmax(0,max-content) auto;gap:2px 14px;margin:0;font-size:15px}
+.hours dt{color:#cfc5b0;font-weight:400}.hours dd{margin:0;color:#fff;font-weight:700;white-space:nowrap}
+.ct-card .btn.wa{width:100%;justify-content:center;margin-top:auto;border-radius:10px}
+.chan{margin:0 0 20px}
+.status{align-self:flex-start}
+.ct-form h3{font-size:22px;color:#fff;margin:0 0 6px}
+.ct-form .sub{color:#b9b09d;margin:0 0 22px}
+.ct-form form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.ct-form .full{grid-column:1/-1}
+.ct-form label{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px 6px;font-size:14px;font-weight:600;color:#e9e0cc}
+.ct-form label>input,.ct-form label>select,.ct-form label>textarea{flex:1 1 100%}
+.ct-form label em{font-style:normal;color:#958c79;font-weight:400}
+.ct-form input,.ct-form select,.ct-form textarea{border:1px solid rgba(240,199,94,.22);border-radius:10px;background:#0f0e0c;color:#fff;transition:border-color .25s,box-shadow .25s}
+.ct-form input::placeholder,.ct-form textarea::placeholder{color:#6f685b}
+.ct-form input:focus,.ct-form select:focus,.ct-form textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(212,166,42,.22),0 0 18px rgba(212,166,42,.18);outline:none}
+.ct-form select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#f0c75e 50%),linear-gradient(135deg,#f0c75e 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.ct-form select option{background:#151412;color:#fff}
+.cond{grid-column:1/-1;display:none}
+.cond>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.cond.show{display:block}
+.cond.show>div{animation:condIn .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes condIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.cond .full{grid-column:1/-1}
+.cond-in{padding-top:2px}
+.ct-form .btn.gold{grid-column:1/-1;justify-content:center;border-radius:10px;margin-top:4px}
+.ct-form .note{grid-column:1/-1;margin:0;color:#958c79;font-size:14px}
+.ct-form .err{color:#ffb3b3}
+@media(max-width:900px){.ct-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ct-form form,.cond>div{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.status.open i::after,.chan li:hover .ci svg{animation:none}.cond.show>div{animation:none}}
+.nw{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.note{font-size:14px;color:var(--mute)}
+form{display:grid;gap:14px}
+label{font-weight:700;display:grid;gap:6px}
+input,select,textarea{font:16px Archivo,sans-serif;padding:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:none}
+footer{background:var(--black);color:#d8ccb3;font-size:14px;border-top:3px solid var(--gold)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
+.float{position:fixed;right:16px;bottom:16px;z-index:6;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.float svg{width:32px;height:32px}
+@keyframes blink{50%{opacity:.15}}
+.led{animation:blink 1.6s steps(1) infinite}
+[hidden]{display:none!important}
+.navcta{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border:1.5px solid var(--gold);border-radius:10px;font-weight:700;text-decoration:none;color:var(--ink);white-space:nowrap;transition:background .25s}
+.navcta svg{width:18px;height:18px;color:var(--gold)}
+.navcta:hover{background:color-mix(in srgb,var(--gold) 15%,transparent)}
+.btn.tk{position:relative;overflow:hidden;background:rgba(212,166,42,.08);border:2px solid var(--gold2);color:var(--gold2)}
+.btn.tk svg{width:22px;height:22px;color:var(--gold2);transition:transform .4s}
+.btn.tk::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(246,215,122,.45),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.btn.tk:hover{background:rgba(212,166,42,.16);color:#fff;border-color:#f6d77a;box-shadow:0 0 24px -4px rgba(240,199,94,.5)}
+.btn.tk:hover::after{left:130%}
+.btn.tk:hover svg{transform:rotate(-20deg)}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:18px;min-height:44px;color:#d9cfb8;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(240,199,94,.4)}
+.more:hover{color:var(--gold2)}
+.chv{position:relative;overflow:hidden;min-height:80vh;background:linear-gradient(165deg,#0b0a09,#1c1b18 55%,#0b0a09);color:#f3eee3}
+.chv::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(212,166,42,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(212,166,42,.05) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 70% 0,#000 10%,transparent 60%);-webkit-mask-image:radial-gradient(ellipse at 70% 0,#000 10%,transparent 60%);pointer-events:none}
+.chv .wrap{position:relative}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-bottom:20px;color:#d9cfb8;text-decoration:none;font-weight:600}
+.back:hover{color:var(--gold2)}
+.chv .kicker{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--gold2)}
+.chv .kicker::before{content:"";width:28px;height:2px;background:var(--gold)}
+.chv h1{font-size:clamp(34px,4.6vw,54px);font-weight:300;font-stretch:108%;color:#fff;margin:0 0 16px}
+.chv h1 b{font-weight:800;background:linear-gradient(90deg,#f6d77a,#d4a62a 60%,#b8871a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chv .lead{color:#b9b09d;max-width:44em}
+.chgrid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:24px;margin-top:clamp(28px,4vw,44px);align-items:start}
+.tkf{position:relative;display:grid;gap:18px}
+.tkf::before,.tkf::after{content:"";position:absolute;left:31px;top:40px;bottom:120px;width:2px;background:rgba(212,166,42,.2)}
+.tkf::after{background:linear-gradient(180deg,#f6d77a,#d4a62a,#8a6512);transform-origin:top;transform:scaleY(0);transition:transform 1.8s cubic-bezier(.4,0,.2,1) .2s}
+.chv.go .tkf::after{transform:scaleY(1)}
+.stp{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.chv.go .stp{opacity:1;transform:none}
+.chv.go .stp:nth-child(2){transition-delay:.15s}.chv.go .stp:nth-child(3){transition-delay:.3s}
+.stp .badge{position:relative;z-index:1;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a2721,#0e0d0b);border:1.5px solid var(--gold);color:var(--gold2);box-shadow:0 0 0 6px #141310}
+.stp .badge svg{width:26px;height:26px}
+.stp .box{border-radius:16px;padding:22px 22px 24px;background:linear-gradient(180deg,#1c1a17,#121110);border:1px solid rgba(212,166,42,.25)}
+.stp h2{font-size:20px;font-weight:800;color:#fff;margin:0 0 4px}
+.stp .n{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--gold2);margin-bottom:6px}
+.fg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 14px;margin-top:16px}
+.fg .c6{grid-column:span 6}.fg .c4{grid-column:span 4}.fg .c3{grid-column:span 3}.fg .c2{grid-column:span 2}
+.fld{display:grid;gap:7px;font-size:14px;font-weight:600;color:#e9e0cc}
+.fld .req{color:var(--gold2);margin-left:2px}
+.fld .opt{color:#958c79;font-weight:400}
+.fld input,.fld select,.fld textarea{font:16px Archivo,sans-serif;width:100%;min-height:52px;padding:13px 14px;border-radius:10px;border:1px solid rgba(240,199,94,.22);background:#0f0e0c;color:#fff;transition:border-color .25s,box-shadow .25s}
+.fld textarea{min-height:140px;resize:vertical;line-height:1.5}
+.fld input::placeholder,.fld textarea::placeholder{color:#6f685b}
+.fld select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#f0c75e 50%),linear-gradient(135deg,#f0c75e 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.fld select option{background:#151412;color:#fff}
+.fld.need input,.fld.need select,.fld.need textarea{border-color:rgba(240,199,94,.42)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(212,166,42,.22),0 0 18px rgba(212,166,42,.2);outline:none}
+.fld [aria-invalid=true]{border-color:#e07a7a!important;box-shadow:0 0 0 3px rgba(224,122,122,.18)}
+.fld .msg{font-size:13px;font-weight:500;color:#f0a8a8;min-height:0}
+.fld .msg:empty{display:none}
+.chk{display:flex;align-items:flex-start;gap:12px;padding:14px;border-radius:10px;border:1px dashed rgba(240,199,94,.4);background:rgba(212,166,42,.06);font-size:15px;color:#e9e0cc;cursor:pointer}
+.chk input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:#d4a62a}
+.tip{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;padding:12px 14px;border-radius:10px;background:rgba(63,209,122,.07);border:1px solid rgba(63,209,122,.25);color:#cfe9da;font-size:15px}
+.tip svg{width:20px;height:20px;flex:none;color:#3fd17a;margin-top:2px}
+.submit{display:grid;gap:10px;padding-left:82px}
+.submit .btn{justify-content:center;border-radius:12px;min-height:56px;font-size:17px}
+.submit .note{margin:0;color:#958c79;font-size:14px}
+.submit .err{color:#f0a8a8}
+.aside{position:sticky;top:96px;display:grid;gap:16px}
+.aside .ct-card{display:block}
+.aside .status{display:flex;width:max-content}
+.aside h3{font-size:18px;color:#fff;margin:0 0 12px}
+.aside p{color:#b9b09d;font-size:15px;margin:12px 0 0}
+@media(max-width:960px){.chgrid{grid-template-columns:minmax(0,1fr)}.aside{position:static}}
+@media(max-width:600px){.nav .wrap{flex-wrap:nowrap}.logo img{height:22px}.navcta{padding:6px 10px;font-size:14px;margin-left:auto}.tkf::before,.tkf::after{display:none}.stp{grid-template-columns:minmax(0,1fr);gap:0}.stp .badge{width:48px;height:48px;margin:0 0 -24px 18px;box-shadow:0 0 0 5px #141310}.stp .badge svg{width:22px;height:22px}.stp .box{padding-top:34px}.fg .c4,.fg .c3,.fg .c2{grid-column:span 6}.submit{padding-left:0}.ctas .btn.tk{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.stp{opacity:1;transform:none;transition:none}.tkf::after{transition:none;transform:none}.btn.tk::after{display:none}}
+@media(prefers-reduced-motion:reduce){.led,.sweep,.pulse,.rise{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.two,.hero-in{grid-template-columns:minmax(0,1fr)}.art{max-width:380px;justify-self:center}.links{margin-left:0}}
+@media(max-width:600px){.links{display:none}.eyebrow{font-size:11px;letter-spacing:.08em}.eyebrow::before,.eyebrow i{display:none}.eyebrow span{display:block;width:100%}.ctas .btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="pm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f2ee"/><stop offset="1" stop-color="#c9c5bd"/></linearGradient>
+<linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3833"/><stop offset="1" stop-color="#16140f"/></linearGradient>
+<linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d77a"/><stop offset=".6" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a6512"/></linearGradient>
+<radialGradient id="pl" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#4a4f63"/><stop offset=".6" stop-color="#0d0e14"/><stop offset="1" stop-color="#000"/></radialGradient>
+</defs>
+  <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8 0 1.6 1.2 3.2 1.4 3.4.2.2 2.3 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z" fill="#fff"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/#inicio" aria-label="Rematel, início"><img class="lg-d" src="/logo-dark-ink.png" alt="Rematel" width="921" height="121"><img class="lg-l" src="/logo-light-ink.png" alt="" width="921" height="121"></a>
+    <nav class="links" aria-label="Seções">
+      <a href="/#servicos">Serviços</a>
+      <a href="/#venda">Venda</a>
+      <a href="/#comodato">Comodato</a>
+      <a href="/#atendimento">Atendimento</a>
+      <a href="/#contato">Contato</a>
+    </nav>
+    <a class="navcta" href="/chamado"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.5 5.5a4 4 0 0 0-5 5L3 17l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>Abrir chamado</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="eyebrow rise"><span>REMATEL TELECOMUNICAÇÕES</span><i></i><span>MAIS DE 40 ANOS DE EXPERIÊNCIA</span></p>
+      <h1 class="rise d1">Tecnologia que conecta. <b>Segurança que protege.</b></h1>
+      <p class="sub rise d2">Soluções completas em segurança eletrônica, telecomunicações, automação e assistência técnica especializada.</p>
+      <p class="desc rise d3">Atendemos residências, empresas, condomínios e propriedades rurais em Jales e região, com experiência, qualidade e confiança.</p>
+      <div class="ctas rise d4">
+        <a class="btn gold js-wa" data-msg="Olá, Rematel! Gostaria de solicitar um orçamento." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Solicite seu orçamento</a>
+        <a class="btn tk" href="/chamado"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.5 5.5a4 4 0 0 0-5 5L3 17l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>Abrir chamado técnico</a>
+      </div>
+      <a class="more rise d4" href="/#servicos">Conheça nossos serviços <span aria-hidden="true">→</span></a>
+      <div class="years rise d5"><strong>40+</strong><span>anos de experiência em<br>tecnologia e segurança</span></div>
+    </div>
+    <div class="art rise d2">
+      <svg viewBox="0 0 540 540" role="img" aria-label="Ilustração de uma câmera de segurança conectada a uma rede de dispositivos">
+        <defs>
+          <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d77a"/><stop offset=".55" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a6512"/></linearGradient>
+          <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2822"/><stop offset="1" stop-color="#121110"/></linearGradient>
+          <radialGradient id="lens" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#3a3a46"/><stop offset=".6" stop-color="#0c0c10"/><stop offset="1" stop-color="#000"/></radialGradient>
+          <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0c75e" stop-opacity=".35"/><stop offset="1" stop-color="#f0c75e" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g fill="none" stroke="#d4a62a" stroke-opacity=".28">
+          <circle cx="270" cy="270" r="250"/><circle cx="270" cy="270" r="190" stroke-dasharray="2 8"/><circle cx="270" cy="270" r="130"/>
+        </g>
+        <g class="sweep"><path d="M270 270 L270 20 A250 250 0 0 1 447 93 Z" fill="url(#beam)"/></g>
+        <g stroke="#d4a62a" stroke-opacity=".5" stroke-width="1.2" fill="none">
+          <path d="M270 270 L96 150 M270 270 L452 170 M270 270 L120 420 M270 270 L430 410 M270 270 L270 500"/>
+        </g>
+        <g fill="#0a0908" stroke="url(#gd)" stroke-width="2">
+          <circle cx="96" cy="150" r="20"/><circle cx="452" cy="170" r="20"/><circle cx="120" cy="420" r="20"/><circle cx="430" cy="410" r="20"/><circle cx="270" cy="500" r="16"/>
+        </g>
+        <g fill="#f0c75e"><circle class="pulse" cx="96" cy="150" r="5"/><circle class="pulse" cx="452" cy="170" r="5"/><circle class="pulse" cx="120" cy="420" r="5"/><circle class="pulse" cx="430" cy="410" r="5"/><circle class="pulse" cx="270" cy="500" r="4"/></g>
+        <g stroke="#f0c75e" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M88 150h16M96 142v16"/><path d="M444 166h16M444 174h16"/><path d="M112 416l8 8 8-8"/><rect x="423" y="403" width="14" height="14" rx="2"/>
+        </g>
+        <!-- dome camera -->
+        <g transform="translate(270 262)">
+                    <rect x="-110" y="-96" width="220" height="34" rx="10" fill="url(#body)" stroke="url(#gd)" stroke-width="2"/>
+          <path d="M-96 -62 A96 96 0 0 0 96 -62 Z" fill="url(#body)" stroke="url(#gd)" stroke-width="2"/>
+          <path d="M-96 -62 A96 96 0 0 0 96 -62" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="14" transform="translate(0 6) scale(.9)"/>
+          <circle cx="0" cy="-6" r="44" fill="#0b0b0e" stroke="url(#gd)" stroke-width="3"/>
+          <circle cx="0" cy="-6" r="30" fill="url(#lens)"/>
+          <circle cx="0" cy="-6" r="12" fill="#151a2a" stroke="#d4a62a" stroke-opacity=".6"/>
+          <circle cx="-9" cy="-16" r="6" fill="#fff" opacity=".55"/>
+          <circle class="led" cx="66" cy="-79" r="4" fill="#d7182a"/>
+          <text x="-92" y="-73" font-family="Archivo,sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#d4a62a">REMATEL</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="strip">
+    <div class="wrap">
+      <span>Manutenção e conserto</span>
+      <span>Instalação completa</span>
+      <span>Venda de equipamentos e materiais</span>
+      <span>Residências, comércios e condomínios</span>
+    </div>
+  </div>
+</section>
+
+<section class="band svc" id="servicos">
+  <div class="wrap">
+    <p class="kicker">NOSSAS SOLUÇÕES</p>
+    <h2>Tecnologia e segurança <b>em um só lugar</b></h2>
+    <p class="lead">Venda, instalação, manutenção e reparo especializado. Soluções completas para residências, empresas, condomínios e propriedades rurais.</p>
+    <div class="groups" id="groups"></div>
+    <div class="svc-cta">
+      <p>Não encontrou o que precisa? Fale com um especialista.</p>
+      <a class="btn gold js-wa" data-msg="Olá, Rematel! Gostaria de falar com um especialista." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="band sale" id="venda">
+  <div class="wrap">
+    <div class="sale-head">
+      <div>
+        <p class="kicker">PRODUTOS E EQUIPAMENTOS</p>
+        <h2>Tecnologia de qualidade <b>para cada necessidade.</b></h2>
+        <p class="lead">Comercializamos equipamentos, acessórios e componentes de segurança eletrônica, telecomunicações e automação, com orientação técnica especializada para garantir a escolha ideal para seu projeto.</p>
+      </div>
+      <ul class="difs">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Equipamentos de marcas reconhecidas.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Orientação técnica especializada.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Instalação e suporte técnico.</li>
+      </ul>
+    </div>
+    <div class="prods">
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Câmeras e gravadores"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(40 50)"><rect x="10" y="80" width="120" height="40" rx="4" fill="url(#pk)" stroke="#55514a"/><rect x="18" y="92" width="50" height="4" rx="2" fill="#2a2823"/><circle cx="112" cy="100" r="3" fill="#3fd17a"/><circle cx="100" cy="100" r="3" fill="url(#pg)"/><text x="18" y="112" font-size="8" font-family="Archivo,sans-serif" fill="#8d877b">NVR</text></g>
+<g transform="translate(150 30)"><rect x="40" y="0" width="16" height="50" rx="3" fill="url(#pm)"/><rect x="20" y="40" width="56" height="12" rx="6" fill="url(#pm)"/><rect x="-30" y="58" width="120" height="50" rx="22" fill="url(#pm)" transform="rotate(-8 30 83)"/><ellipse cx="-24" cy="92" rx="14" ry="22" fill="#111" transform="rotate(-8 30 83)"/><circle cx="-26" cy="92" r="13" fill="url(#pl)"/><circle cx="-30" cy="88" r="3.5" fill="#fff" opacity=".6"/><path d="M-6 70h80" stroke="url(#pg)" stroke-width="3" transform="rotate(-8 30 83)"/></g></svg></div><div class="body"><h3>Câmeras e gravadores</h3><p>Câmeras analógicas, IP, Wi-Fi, DVR, NVR e discos rígidos.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em câmeras e gravadores. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Alarmes e sensores"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(58 26)"><rect x="0" y="0" width="110" height="146" rx="10" fill="url(#pm)"/><rect x="12" y="14" width="86" height="28" rx="3" fill="#1b2a22"/><text x="20" y="33" font-size="11" font-family="Archivo,sans-serif" fill="#7fe0a7">ARMADO</text><g fill="#d8d4cc" stroke="#aaa59b"><rect x="14" y="54" width="22" height="16" rx="3"/><rect x="44" y="54" width="22" height="16" rx="3"/><rect x="74" y="54" width="22" height="16" rx="3"/><rect x="14" y="76" width="22" height="16" rx="3"/><rect x="44" y="76" width="22" height="16" rx="3"/><rect x="74" y="76" width="22" height="16" rx="3"/><rect x="14" y="98" width="22" height="16" rx="3"/><rect x="44" y="98" width="22" height="16" rx="3"/><rect x="74" y="98" width="22" height="16" rx="3"/><rect x="14" y="120" width="22" height="16" rx="3"/><rect x="44" y="120" width="22" height="16" rx="3"/><rect x="74" y="120" width="22" height="16" rx="3"/></g><circle cx="96" cy="6" r="0"/><rect x="14" y="140" width="82" height="2" fill="url(#pg)"/></g>
+<g transform="translate(196 54)"><path d="M0 0h70v70q0 30-35 44q-35-14-35-44z" fill="url(#pm)"/><path d="M12 30h46v26q0 18-23 28q-23-10-23-28z" fill="#2a2a2e"/><path d="M16 40h38M16 50h38M18 60h34" stroke="#3d3d44" stroke-width="2"/><circle cx="58" cy="14" r="3.5" fill="#d7182a"/></g></svg></div><div class="body"><h3>Alarmes e sensores</h3><p>Centrais de alarme, sensores e acessórios.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em alarmes e sensores. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Automatizadores de portão"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(50 50)"><rect x="0" y="20" width="150" height="104" rx="10" fill="url(#pk)" stroke="#55514a"/><rect x="0" y="20" width="150" height="20" rx="10" fill="#45413a"/><rect x="10" y="100" width="40" height="18" rx="3" fill="#2a2823"/><circle cx="125" cy="112" r="10" fill="#222" stroke="#555"/><path d="M118 112h14M125 105v14" stroke="#777"/><rect x="20" y="58" width="110" height="4" fill="url(#pg)"/><g transform="translate(150 96)"><rect x="0" y="0" width="22" height="22" fill="#333"/><path d="M0 22h80" stroke="#77736a" stroke-width="6"/><g fill="#5a564f"><rect x="6" y="22" width="6" height="8"/><rect x="18" y="22" width="6" height="8"/><rect x="30" y="22" width="6" height="8"/><rect x="42" y="22" width="6" height="8"/><rect x="54" y="22" width="6" height="8"/><rect x="66" y="22" width="6" height="8"/></g></g></g>
+<g transform="translate(222 26) rotate(14)"><rect x="0" y="0" width="44" height="80" rx="14" fill="url(#pm)"/><circle cx="14" cy="26" r="7" fill="#2b2a28"/><circle cx="30" cy="26" r="7" fill="#2b2a28"/><circle cx="14" cy="44" r="7" fill="#2b2a28"/><circle cx="30" cy="44" r="7" fill="url(#pg)"/><circle cx="22" cy="10" r="2.5" fill="#d7182a"/></g></svg></div><div class="body"><h3>Automatizadores de portão</h3><p>Motores, centrais de comando, controles remotos e peças de reposição.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em automatizadores de portão. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Controle de acesso"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(70 22)"><rect x="0" y="0" width="80" height="150" rx="10" fill="url(#pk)" stroke="#55514a"/><rect x="10" y="14" width="60" height="44" rx="4" fill="url(#pl)"/><circle cx="40" cy="80" r="12" fill="#222" stroke="url(#pg)" stroke-width="2"/><g fill="#3a3731"><circle cx="20" cy="108" r="4"/><circle cx="40" cy="108" r="4"/><circle cx="60" cy="108" r="4"/><circle cx="20" cy="124" r="4"/><circle cx="40" cy="124" r="4"/><circle cx="60" cy="124" r="4"/></g><circle cx="40" cy="8" r="2" fill="#3fd17a"/></g>
+<g transform="translate(184 34)"><rect x="0" y="0" width="64" height="140" rx="8" fill="url(#pm)"/><rect x="10" y="12" width="44" height="54" rx="4" fill="#15161b"/><g fill="#9fb4ff" opacity=".9"><circle cx="20" cy="24" r="2.5"/><circle cx="32" cy="24" r="2.5"/><circle cx="44" cy="24" r="2.5"/><circle cx="20" cy="36" r="2.5"/><circle cx="32" cy="36" r="2.5"/><circle cx="44" cy="36" r="2.5"/><circle cx="20" cy="48" r="2.5"/><circle cx="32" cy="48" r="2.5"/><circle cx="44" cy="48" r="2.5"/></g><rect x="44" y="80" width="40" height="14" rx="7" fill="url(#pg)"/><circle cx="32" cy="116" r="7" fill="#d8d4cc" stroke="#aaa59b"/></g></svg></div><div class="body"><h3>Controle de acesso</h3><p>Fechaduras elétricas e digitais, interfones, videoporteiros e controladores.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em controle de acesso. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Redes e telefonia"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(46 70)"><path d="M30 24L18 -36M80 24V-44M130 24l12 -60" stroke="#5a564e" stroke-width="8" stroke-linecap="round"/><rect x="0" y="20" width="160" height="46" rx="12" fill="url(#pk)" stroke="#55514a"/><g fill="#3fd17a"><circle cx="24" cy="44" r="3"/><circle cx="40" cy="44" r="3"/><circle cx="56" cy="44" r="3"/><circle cx="72" cy="44" r="3"/><circle cx="88" cy="44" r="3"/><circle cx="104" cy="44" r="3"/></g><circle cx="136" cy="44" r="4" fill="url(#pg)"/></g>
+<g transform="translate(70 140)"><rect x="0" y="0" width="200" height="26" rx="3" fill="url(#pm)"/><g fill="#2a2823"><rect x="12" y="8" width="11" height="10" rx="1"/><rect x="27" y="8" width="11" height="10" rx="1"/><rect x="42" y="8" width="11" height="10" rx="1"/><rect x="57" y="8" width="11" height="10" rx="1"/><rect x="72" y="8" width="11" height="10" rx="1"/><rect x="87" y="8" width="11" height="10" rx="1"/><rect x="102" y="8" width="11" height="10" rx="1"/><rect x="117" y="8" width="11" height="10" rx="1"/><rect x="132" y="8" width="11" height="10" rx="1"/><rect x="147" y="8" width="11" height="10" rx="1"/></g><rect x="168" y="8" width="20" height="10" fill="url(#pg)"/></g></svg></div><div class="body"><h3>Redes e telefonia</h3><p>Roteadores, switches, equipamentos de conectividade, telefones e centrais PABX.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em redes e telefonia. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Segurança perimetral"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g stroke="#bfbab0" stroke-width="5" stroke-linecap="round"><path d="M60 170V40M140 170V40M220 170V40"/></g><g fill="#e8e4dc"><rect x="52" y="40" width="16" height="10" rx="2"/><rect x="132" y="40" width="16" height="10" rx="2"/><rect x="212" y="40" width="16" height="10" rx="2"/></g><g stroke="url(#pg)" stroke-width="1.8"><path d="M30 60H290"/><path d="M30 76H290"/><path d="M30 92H290"/><path d="M30 108H290"/><path d="M30 124H290"/></g><g fill="none" stroke="#d8d4cc" stroke-width="2"><ellipse cx="70" cy="40" rx="16" ry="22"/><ellipse cx="92" cy="40" rx="16" ry="22"/><ellipse cx="114" cy="40" rx="16" ry="22"/><ellipse cx="136" cy="40" rx="16" ry="22"/><ellipse cx="158" cy="40" rx="16" ry="22"/><ellipse cx="180" cy="40" rx="16" ry="22"/><ellipse cx="202" cy="40" rx="16" ry="22"/><ellipse cx="224" cy="40" rx="16" ry="22"/><ellipse cx="246" cy="40" rx="16" ry="22"/></g><g transform="translate(240 120)"><rect x="0" y="0" width="46" height="30" fill="#ffd400"/><path d="M23 4l-6 12h8l-6 12" stroke="#111" stroke-width="3" fill="none"/></g></svg></div><div class="body"><h3>Segurança perimetral</h3><p>Cercas elétricas, concertinas, lanças para muros e acessórios.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em segurança perimetral. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Energia e proteção"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(70 24)"><rect x="0" y="0" width="90" height="150" rx="8" fill="url(#pk)" stroke="#55514a"/><rect x="14" y="18" width="62" height="30" rx="3" fill="#1b2a22"/><text x="22" y="38" font-size="12" font-family="Archivo,sans-serif" fill="#7fe0a7">100%</text><circle cx="45" cy="80" r="14" fill="#222" stroke="url(#pg)" stroke-width="2.5"/><path d="M45 72v8" stroke="#f0c75e" stroke-width="2.5" stroke-linecap="round"/><path d="M14 118h62M14 128h62M14 138h62" stroke="#2a2823" stroke-width="4"/></g>
+<g transform="translate(180 80)"><rect x="0" y="10" width="90" height="84" rx="6" fill="url(#pm)"/><rect x="12" y="0" width="16" height="12" rx="2" fill="#d7182a"/><rect x="62" y="0" width="16" height="12" rx="2" fill="#222"/><rect x="0" y="40" width="90" height="16" fill="url(#pg)"/><text x="14" y="82" font-size="13" font-weight="700" font-family="Archivo,sans-serif" fill="#55514a">12V</text></g></svg></div><div class="body"><h3>Energia e proteção</h3><p>Nobreaks, fontes de alimentação e baterias.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em energia e proteção (nobreaks, fontes e baterias). Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Cabos e acessórios"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g fill="none" stroke-width="10" stroke-linecap="round"><circle cx="120" cy="104" r="58" stroke="#2f6fd0"/><circle cx="120" cy="104" r="44" stroke="#3a7ee0"/><circle cx="120" cy="104" r="30" stroke="#2f6fd0"/><path d="M178 104c30 0 40 20 60 30" stroke="#3a7ee0"/></g><g transform="translate(230 120) rotate(25)"><rect x="0" y="0" width="34" height="26" rx="3" fill="#e8f0ff" opacity=".9" stroke="#b8c6e0"/><g fill="url(#pg)"><rect x="4.0" y="2" width="2" height="9"/><rect x="7.4" y="2" width="2" height="9"/><rect x="10.8" y="2" width="2" height="9"/><rect x="14.2" y="2" width="2" height="9"/><rect x="17.6" y="2" width="2" height="9"/><rect x="21.0" y="2" width="2" height="9"/><rect x="24.4" y="2" width="2" height="9"/><rect x="27.8" y="2" width="2" height="9"/></g><rect x="8" y="26" width="18" height="6" fill="#c9d5ea"/></g><g fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"><path d="M40 160c40-40 80-30 100-50"/></g><circle cx="40" cy="160" r="8" fill="url(#pg)"/></svg></div><div class="body"><h3>Cabos e acessórios</h3><p>Cabos de rede, CFTV, telefonia, conectores e materiais de instalação.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em cabos e acessórios. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+      <article class="pc"><div class="shot"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ilustração: Peças e componentes"><ellipse cx="160" cy="176" rx="120" ry="9" fill="#000" opacity=".45"/><g transform="translate(48 40)"><rect x="0" y="0" width="224" height="130" rx="6" fill="#0f4d34" stroke="#0a3a27" stroke-width="2"/><g stroke="url(#pg)" stroke-width="1.6" fill="none" opacity=".9"><path d="M20 20h60v30h40M20 110h80v-30h30M200 20v40h-50M200 110h-40v-20M110 20v20"/></g><rect x="88" y="44" width="56" height="44" rx="2" fill="#1a1a1a"/><g fill="#bbb"><rect x="92" y="38" width="3" height="6"/><rect x="92" y="88" width="3" height="6"/><rect x="100" y="38" width="3" height="6"/><rect x="100" y="88" width="3" height="6"/><rect x="108" y="38" width="3" height="6"/><rect x="108" y="88" width="3" height="6"/><rect x="116" y="38" width="3" height="6"/><rect x="116" y="88" width="3" height="6"/><rect x="124" y="38" width="3" height="6"/><rect x="124" y="88" width="3" height="6"/><rect x="132" y="38" width="3" height="6"/><rect x="132" y="88" width="3" height="6"/><rect x="140" y="38" width="3" height="6"/><rect x="140" y="88" width="3" height="6"/></g><text x="96" y="70" font-size="8" font-family="Archivo,sans-serif" fill="#777">RMT</text><rect x="20" y="64" width="34" height="18" rx="2" fill="#222"/><circle cx="180" cy="78" r="14" fill="#1d2b6b"/><circle cx="180" cy="78" r="14" fill="none" stroke="#bbb"/><rect x="164" y="34" width="10" height="22" rx="5" fill="#d7a55a"/><rect x="180" y="34" width="10" height="22" rx="5" fill="#6b8fd7"/><g fill="url(#pg)"><circle cx="12" cy="12" r="5"/><circle cx="212" cy="12" r="5"/><circle cx="12" cy="118" r="5"/><circle cx="212" cy="118" r="5"/></g></g></svg></div><div class="body"><h3>Peças e componentes</h3><p>Componentes eletrônicos e peças de reposição.</p><a class="go js-wa" data-msg="Olá, Rematel! Tenho interesse em peças e componentes. Podem me ajudar?" href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consultar no WhatsApp</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band comod" id="comodato">
+  <div class="wrap">
+    <div class="cm-top">
+      <div>
+        <p class="kicker rv">SEGURANÇA INTELIGENTE • SOLUÇÕES EM COMODATO</p>
+        <h2 class="rv d1">Sua segurança protegida. <b>Seu investimento preservado.</b></h2>
+        <p class="sub rv d2">Tenha um sistema completo de videomonitoramento sem precisar adquirir os equipamentos.</p>
+        <p class="desc rv d2">A Rematel disponibiliza câmeras e gravadores em comodato, realiza a instalação e oferece suporte técnico e manutenção durante a vigência do contrato. Uma solução prática e econômica para proteger residências, empresas, condomínios e propriedades rurais.</p>
+        <div class="cm-act rv d3">
+          <a class="btn gold shine js-wa" data-msg="Olá! Gostaria de conhecer os planos de câmeras em comodato da Rematel." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Solicite uma proposta personalizada</a>
+          <span class="cm-exp"><strong>40+</strong><span>anos de experiência<br>em segurança</span></span>
+        </div>
+      </div>
+      <div class="cm-art rv d2">
+        <svg viewBox="0 40 520 300" role="img" aria-label="Animação: câmera de segurança enviando sinal para um smartphone, que mostra as imagens">
+          <defs>
+            <linearGradient id="cmg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d77a"/><stop offset=".6" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a6512"/></linearGradient>
+            <linearGradient id="cmb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2b26"/><stop offset="1" stop-color="#121110"/></linearGradient>
+            <linearGradient id="feed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2a3a"/><stop offset="1" stop-color="#0d1219"/></linearGradient>
+            <clipPath id="scr"><rect x="378" y="98" width="104" height="196" rx="10"/></clipPath>
+          </defs>
+          <ellipse cx="430" cy="322" rx="80" ry="8" fill="#000" opacity=".5"/>
+          <!-- wall mount and camera -->
+          <rect x="40" y="70" width="18" height="90" rx="4" fill="url(#cmb)" stroke="url(#cmg)" stroke-width="1.5"/>
+          <path d="M58 104h34v14H58z" fill="url(#cmb)" stroke="url(#cmg)" stroke-width="1.5"/>
+          <g transform="rotate(-12 150 120)">
+            <rect x="84" y="92" width="132" height="58" rx="26" fill="url(#cmb)" stroke="url(#cmg)" stroke-width="2"/>
+            <rect x="92" y="84" width="118" height="14" rx="7" fill="#2a2722" stroke="url(#cmg)" stroke-width="1.2"/>
+            <circle cx="208" cy="121" r="22" fill="#0b0b0e" stroke="url(#cmg)" stroke-width="2.5"/>
+            <circle cx="208" cy="121" r="13" fill="#141a2c"/><circle cx="203" cy="116" r="4" fill="#fff" opacity=".5"/>
+            <circle class="rec" cx="104" cy="121" r="4" fill="#d7182a"/>
+          </g>
+          <!-- signal arcs -->
+          <g transform="translate(236 100)">
+            <path class="sig" d="M0 -14 A20 20 0 0 1 0 26"/>
+            <path class="sig s2" d="M12 -30 A40 40 0 0 1 12 42"/>
+            <path class="sig s3" d="M24 -46 A60 60 0 0 1 24 58"/>
+          </g>
+          <path d="M150 120 C 230 40, 300 40, 372 112" fill="none" stroke="#d4a62a" stroke-opacity=".3" stroke-dasharray="3 7"/>
+          <circle class="pkt" r="4"/><circle class="pkt p2" r="4"/>
+          <!-- phone -->
+          <rect x="366" y="80" width="128" height="232" rx="22" fill="#0d0c0b" stroke="url(#cmg)" stroke-width="2.5"/>
+          <rect x="414" y="88" width="32" height="6" rx="3" fill="#2a2722"/>
+          <g clip-path="url(#scr)">
+            <rect x="378" y="98" width="104" height="196" fill="url(#feed)"/>
+            <path d="M378 250 L410 214 L432 232 L458 200 L482 226 V294 H378Z" fill="#26364a"/>
+            <rect x="392" y="236" width="30" height="28" fill="#33475f"/><rect x="398" y="242" width="8" height="8" fill="#f0c75e" opacity=".6"/>
+            <rect class="scan" x="378" y="150" width="104" height="2" fill="#f0c75e" opacity=".55"/>
+            <rect x="378" y="98" width="104" height="22" fill="#000" opacity=".45"/>
+            <circle class="rec" cx="390" cy="109" r="3.5" fill="#d7182a"/>
+            <text x="398" y="113" font-family="Archivo,sans-serif" font-size="10" font-weight="700" fill="#fff">AO VIVO</text>
+            <text x="388" y="286" font-family="Archivo,sans-serif" font-size="9" fill="#d9cfb8">Câmera 01 • Entrada</text>
+          </g>
+          <rect x="378" y="98" width="104" height="196" rx="10" fill="none" stroke="#f0c75e" stroke-opacity=".25"/>
+        </svg>
+      </div>
+    </div>
+    <div class="bens">
+      <article class="bc rv"><div class="in"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v10H4z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/><path d="M12 11v4M10 13h4"/></g></svg></span><h3>Economia na aquisição</h3><p>Tenha acesso a equipamentos de segurança sem precisar investir na compra das câmeras e gravadores.</p></div></article>
+      <article class="bc rv d1"><div class="in"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5a4 4 0 0 0-5 5L3 17l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></g></svg></span><h3>Instalação especializada</h3><p>Projeto e instalação realizados por nossa equipe técnica, de acordo com as necessidades do seu imóvel.</p></div></article>
+      <article class="bc rv d2"><div class="in"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g></svg></span><h3>Manutenção e suporte técnico</h3><p>Conte com a assistência técnica da Rematel para manter seu sistema em funcionamento, conforme as condições contratuais.</p></div></article>
+      <article class="bc rv d3"><div class="in"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/><path d="M3 8a8 8 0 0 1 0 8M21 8a8 8 0 0 1 0 8" opacity=".7"/></g></svg></span><h3>Acesso remoto</h3><p>Acompanhe as imagens das suas câmeras diretamente pelo celular, de onde estiver, mediante conexão com a internet.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="como-funciona">
+  <div class="wrap">
+    <div class="how-head rv">
+      <p class="kicker">COMO FUNCIONA</p>
+      <h2>Atendimento simples, <b>rápido e profissional</b></h2>
+      <p class="lead">Da solicitação inicial até a conclusão do serviço, a Rematel oferece um processo claro, ágil e seguro para instalações, manutenções, reparos e orçamentos.</p>
+    </div>
+    <ol class="flow">
+      <li class="st rv"><span class="num" aria-hidden="true">1</span><div class="scard"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2 3.8 4.5 4.5l1.2-1.2 1.8.8-.4 1.6c-3.6.2-7.3-3.4-7.1-7l1.6-.4.8 1.8z"/></g></svg></span><h3><span class="sr">Etapa 1: </span>Fale com nossa equipe</h3><p>Entre em contato pelo WhatsApp e explique o que você precisa. Se quiser, envie fotos ou vídeos para agilizar a avaliação inicial.</p></div></li>
+      <li class="st rv d1"><span class="num" aria-hidden="true">2</span><div class="scard"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M9 3.5h6v3H9z"/><path d="M8.5 11l1.5 1.5 2.5-2.5M8.5 16l1.5 1.5 2.5-2.5M14.5 11.5h1.5M14.5 16.5h1.5"/></g></svg></span><h3><span class="sr">Etapa 2: </span>Análise e orçamento</h3><p>Nossa equipe registra a solicitação, analisa a necessidade e informa os próximos passos, incluindo visita técnica e orçamento quando necessário.</p></div></li>
+      <li class="st rv d2"><span class="num" aria-hidden="true">3</span><div class="scard"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5a4 4 0 0 0-5 5L3 17l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></g></svg></span><h3><span class="sr">Etapa 3: </span>Execução do serviço</h3><p>Realizamos a instalação, manutenção ou reparo com técnica, organização e os materiais adequados para cada projeto.</p></div></li>
+      <li class="st rv d3"><span class="num" aria-hidden="true">4</span><div class="scard"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g></svg></span><h3><span class="sr">Etapa 4: </span>Teste e orientação final</h3><p>Ao concluir o serviço, fazemos os testes necessários e orientamos você sobre o funcionamento do equipamento ou sistema.</p></div></li>
+    </ol>
+    <div class="how-cta rv">
+      <p>Pronto para começar? Nossa equipe está à disposição.</p>
+      <a class="btn gold shine js-wa" data-msg="Olá, Rematel! Gostaria de falar com a equipe sobre um atendimento." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar com a Rematel</a>
+    </div>
+  </div>
+</section>
+
+<section class="band area" id="atendimento">
+  <div class="wrap area-grid">
+    <div class="rv">
+      <p class="kicker">NOSSA PRESENÇA REGIONAL</p>
+      <h2>Tecnologia e segurança <b>em Jales e região.</b></h2>
+      <p class="lead">Com mais de 40 anos de experiência, a Rematel oferece soluções completas em segurança eletrônica, telecomunicações, automação e assistência técnica em Jales e região.</p>
+      <p class="lead">Atendemos residências, empresas, comércios, indústrias, condomínios e propriedades rurais, levando tecnologia, segurança e atendimento especializado até você.</p>
+      <div class="area-cta">
+        <h3>Precisa de atendimento na sua cidade?</h3>
+        <p>Entre em contato com nossa equipe e conheça as soluções que a Rematel pode oferecer para você ou sua empresa.</p>
+        <a class="btn gold shine js-wa" data-msg="Olá! Gostaria de consultar a disponibilidade de atendimento da Rematel na minha cidade." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Consulte nossa área de atendimento</a>
+      </div>
+    </div>
+    <div class="mapcard rv d2">
+        <svg class="rmap" viewBox="0 0 620 381" role="img" aria-label="Mapa estilizado da região de Jales, no noroeste de São Paulo, com Jales em destaque como sede da Rematel e cidades vizinhas marcadas">
+          <defs><radialGradient id="jg"><stop offset="0" stop-color="#f6d77a"/><stop offset="1" stop-color="#d4a62a"/></radialGradient></defs>
+          <rect width="620" height="381" class="m-bg"/>
+          <g class="m-grat"><path d="M93.9 0V381"/><path d="M187.9 0V381"/><path d="M281.8 0V381"/><path d="M375.8 0V381"/><path d="M469.7 0V381"/><path d="M563.6 0V381"/><path d="M0 60.1H620"/><path d="M0 160.3H620"/><path d="M0 260.4H620"/><path d="M0 360.6H620"/></g>
+          <path class="m-river wide" d="M142.8 4.0 Q142.8 4.0 150.3 26.1 Q157.8 48.1 157.8 70.1 Q157.8 92.1 142.8 120.1 Q127.8 148.2 95.8 176.2 Q63.9 204.3 54.5 232.3 Q45.1 260.4 32.0 290.4 Q18.8 320.5 9.4 350.6 T0.0 380.6"/><path class="m-river" d="M620.0 68.1 Q620.0 68.1 582.4 58.1 Q544.8 48.1 507.2 54.1 Q469.7 60.1 432.1 46.1 Q394.5 32.1 356.9 40.1 Q319.4 48.1 281.8 52.1 Q244.2 56.1 216.1 70.1 Q187.9 84.1 172.9 88.1 T157.8 92.1"/><path class="m-river thin" d="M526.1 380.6 Q526.1 380.6 479.1 360.6 Q432.1 340.5 385.1 324.5 Q338.2 308.5 291.2 300.5 Q244.2 292.5 206.6 286.4 Q169.1 280.4 122.2 274.4 Q75.2 268.4 60.2 264.4 T45.1 260.4"/>
+          <path class="m-road" d="M571.2 228.4 Q571.2 228.4 539.2 210.4 Q507.3 192.3 489.1 183.1 Q471.0 173.8 441.8 174.6 Q412.6 175.3 385.6 171.6 Q358.5 167.8 340.2 163.3 Q322.0 158.8 292.5 153.5 Q263.0 148.2 239.4 145.8 Q215.8 143.5 192.4 125.8 T169.1 108.2"/>
+          <text class="m-state" x="432.1" y="20.0" text-anchor="middle">MINAS GERAIS</text>
+          <text class="m-state" x="26.3" y="228.4" text-anchor="middle" transform="rotate(-90 26.3 228.4)">MATO GROSSO DO SUL</text>
+          <text class="m-water" x="357.0" y="42.1" text-anchor="middle">Rio Grande</text>
+          <text class="m-water" x="142.8" y="156.3" text-anchor="middle" transform="rotate(56 142.8 156.3)">Rio Paraná</text>
+          <g class="rays"><path class="ray" style="animation-delay:0.00s" d="M358.5 167.8 Q287.1 141.7 215.8 143.5"/><path class="ray" style="animation-delay:0.45s" d="M358.5 167.8 Q414.8 156.8 471.0 173.8"/><path class="ray" style="animation-delay:0.90s" d="M358.5 167.8 Q340.2 149.3 322.0 158.8"/><path class="ray" style="animation-delay:1.35s" d="M358.5 167.8 Q317.9 183.3 277.4 226.8"/><path class="ray" style="animation-delay:1.80s" d="M358.5 167.8 Q385.6 157.6 412.6 175.3"/><path class="ray" style="animation-delay:2.25s" d="M358.5 167.8 Q465.2 184.7 571.9 229.5"/><path class="ray" style="animation-delay:2.70s" d="M358.5 167.8 Q393.3 229.8 428.1 319.8"/><path class="ray" style="animation-delay:3.15s" d="M358.5 167.8 Q323.9 106.2 289.4 72.6"/><path class="ray" style="animation-delay:3.60s" d="M358.5 167.8 Q208.7 185.6 58.8 231.3"/><path class="ray" style="animation-delay:4.05s" d="M358.5 167.8 Q356.9 237.3 355.2 334.9"/><path class="ray" style="animation-delay:4.50s" d="M358.5 167.8 Q350.6 121.0 342.7 102.2"/></g>
+          <g class="towns"><g class="town"><circle cx="215.8" cy="143.5" r="4.5"/><text x="206.8" y="147.5" text-anchor="end">Santa Fé do Sul</text></g><g class="town"><circle cx="471.0" cy="173.8" r="4.5"/><text x="480.0" y="177.8" text-anchor="start">Fernandópolis</text></g><g class="town"><circle cx="322.0" cy="158.8" r="4.5"/><text x="313.0" y="162.8" text-anchor="end">Urânia</text></g><g class="town"><circle cx="277.4" cy="226.8" r="4.5"/><text x="268.4" y="230.8" text-anchor="end">Palmeira d’Oeste</text></g><g class="town"><circle cx="412.6" cy="175.3" r="4.5"/><text x="426.6" y="197.3" text-anchor="middle">Estrela d’Oeste</text></g><g class="town"><circle cx="571.9" cy="229.5" r="4.5"/><text x="562.9" y="233.5" text-anchor="end">Votuporanga</text></g><g class="town"><circle cx="428.1" cy="319.8" r="4.5"/><text x="437.1" y="323.8" text-anchor="start">General Salgado</text></g><g class="town"><circle cx="289.4" cy="72.6" r="4.5"/><text x="298.4" y="76.6" text-anchor="start">Santa Albertina</text></g><g class="town"><circle cx="58.8" cy="231.3" r="4.5"/><text x="67.8" y="235.3" text-anchor="start">Ilha Solteira</text></g><g class="town"><circle cx="355.2" cy="334.9" r="4.5"/><text x="346.2" y="338.9" text-anchor="end">Auriflama</text></g><g class="town"><circle cx="342.7" cy="102.2" r="4.5"/><text x="351.7" y="106.2" text-anchor="start">Paranapuã</text></g></g>
+          <g class="hq" transform="translate(358.5 167.8)">
+            <circle class="pulse-ring" r="10"/><circle class="pulse-ring r2" r="10"/>
+            <circle r="11" fill="url(#jg)" stroke="#fff" stroke-width="3"/>
+            <circle r="3.5" fill="#141210"/>
+            <g transform="translate(0 -34)"><rect x="-46" y="-14" width="92" height="26" rx="13" class="hq-tag"/><text y="4" text-anchor="middle" class="hq-txt">Jales • Sede</text></g>
+          </g>
+          <g class="m-north" transform="translate(590 34)"><path d="M0 -16L6 6 0 2-6 6z"/><text y="22" text-anchor="middle">N</text></g>
+        </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <div class="ct-head rv">
+      <p class="kicker">CENTRAL DE ATENDIMENTO</p>
+      <h2>Sua próxima solução <b>começa aqui.</b></h2>
+      <p class="lead">Precisa de uma instalação, manutenção, reparo ou orçamento? Conte com nossa equipe especializada e com a experiência de quem atua há mais de 40 anos no mercado.</p>
+    </div>
+    <div class="ct-grid">
+      <div class="ct-card rv d1">
+        <p class="status" id="status" aria-live="polite"><i></i><span>Verificando horário…</span></p>
+        <ul class="chan">
+          <li><span class="ci chat"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa"/></svg></span><div><small>WhatsApp</small><a class="js-wa" data-msg="Olá, Rematel!" href="https://wa.me/551736223333" target="_blank" rel="noopener">(17) 3622-3333</a></div></li>
+          <li><span class="ci ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><small>Telefone</small><a href="tel:+551736223333">(17) 3622-3333</a></div></li>
+          <li><span class="ci mail"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></svg></span><div><small>E-mail</small><a href="mailto:remateltelecom@gmail.com">remateltelecom@gmail.com</a></div></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></svg></span><div><small>Área de atendimento</small><span class="v">Jales/SP e região</span></div></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></svg></span><div><small>Horário de funcionamento</small><dl class="hours"><dt>Segunda a sexta-feira</dt><dd>das 8h às 18h</dd><dt>Sábado</dt><dd>das 8h às 13h</dd><dt>Domingo</dt><dd>fechado</dd></dl></div></li>
+        </ul>
+        <a class="btn wa js-wa" data-msg="Olá, Rematel! Gostaria de falar com a equipe." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Fale diretamente pelo WhatsApp</a>
+      </div>
+      <div class="ct-card ct-form rv d2">
+        <h3>Como podemos ajudar você?</h3>
+        <p class="sub">Selecione o atendimento desejado e fale diretamente com nossa equipe.</p>
+        <form id="f" novalidate>
+          <label for="nome">Nome<input id="nome" autocomplete="name" required></label>
+          <label for="cidade">Cidade<input id="cidade" autocomplete="address-level2" placeholder="Ex.: Jales"></label>
+          <label for="tipo" class="full">Tipo de atendimento<select id="tipo" required>
+            <option value="">Selecione</option>
+            <option>Solicitar orçamento</option>
+            <option>Solicitar visita técnica</option>
+            <option>Instalação de equipamentos</option>
+            <option>Manutenção e reparos</option>
+            <option>Conserto de celular</option>
+            <option>Reparo de placas eletrônicas</option>
+            <option>Compra de equipamentos e acessórios</option>
+            <option>Câmeras em comodato</option>
+            <option>Outros assuntos</option>
+          </select></label>
+          <div class="cond" data-for="cel"><div><label for="marca">Marca <em>(opcional)</em><input id="marca" placeholder="Ex.: Samsung"></label><label for="modelo">Modelo <em>(opcional)</em><input id="modelo" placeholder="Ex.: Galaxy A54"></label><label for="defeito" class="full">Defeito <em>(opcional)</em><input id="defeito" placeholder="Ex.: tela quebrada, não carrega"></label></div></div>
+          <div class="cond" data-for="placa"><div><label for="equip" class="full">Equipamento<input id="equip" placeholder="Ex.: central de alarme, placa de motor de portão"></label></div></div>
+          <div class="cond" data-for="compra"><div><label for="produto" class="full">Produto desejado<input id="produto" placeholder="Ex.: kit com 4 câmeras, motor deslizante"></label></div></div>
+          <div class="cond" data-for="comodato"><div><label for="imovel">Tipo de imóvel<select id="imovel"><option value="">Selecione</option><option>Residência</option><option>Empresa ou comércio</option><option>Condomínio</option><option>Indústria</option><option>Propriedade rural</option><option>Outro</option></select></label><label for="qtd">Quantidade estimada de câmeras<input id="qtd" type="number" min="1" max="200" inputmode="numeric" placeholder="Ex.: 4"></label></div></div>
+          <label for="msg" class="full">Descrição da solicitação<textarea id="msg" rows="4" placeholder="Conte o que você precisa"></textarea></label>
+          <div class="cond" data-for="end"><div><label for="end" class="full">Endereço do serviço<input id="end" autocomplete="street-address" placeholder="Rua, número e bairro"></label></div></div>
+          <button class="btn gold shine" type="submit"><svg><use href="#wa"/></svg>Solicitar atendimento pelo WhatsApp</button>
+          <p class="note" id="fnote" aria-live="polite">A mensagem será encaminhada somente após sua confirmação no WhatsApp.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="band chv" id="chamado" hidden aria-labelledby="ch-t">
+  <div class="wrap">
+    <a class="back" href="/#inicio"><span aria-hidden="true">←</span> Voltar à página inicial</a>
+    <p class="kicker">CENTRAL DE SUPORTE TÉCNICO</p>
+    <h1 id="ch-t">Abrir chamado <b>técnico</b></h1>
+    <p class="lead">Está enfrentando algum problema com seu equipamento? Informe seus dados e descreva o defeito. Nossa equipe técnica entrará em contato para dar continuidade ao atendimento.</p>
+    <div class="chgrid">
+      <form class="tkf" id="tk" novalidate>
+        <div class="stp"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7"/></g></svg></span><div class="box"><span class="n">ETAPA 1</span><h2>Identificação do cliente</h2>
+          <div class="fg"><label class="fld c6 need" for="tk-nome" data-f="tk-nome"><span>Nome completo ou nome da empresa <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><input id="tk-nome" autocomplete="name"><span class="msg" id="tk-nome-m" aria-live="polite"></span></label></div></div></div>
+        <div class="stp"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></svg></span><div class="box"><span class="n">ETAPA 2</span><h2>Local do atendimento</h2>
+          <div class="fg">
+            <label class="fld c6 need" for="tk-cidade" data-f="tk-cidade"><span>Cidade <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><input id="tk-cidade" autocomplete="address-level2" placeholder="Ex.: Jales"><span class="msg" id="tk-cidade-m" aria-live="polite"></span></label>
+            <label class="fld c4 need" for="tk-rua" data-f="tk-rua"><span>Rua ou avenida <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><input id="tk-rua" autocomplete="address-line1"><span class="msg" id="tk-rua-m" aria-live="polite"></span></label>
+            <label class="fld c2 need" for="tk-num" data-f="tk-num"><span>Número <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><input id="tk-num" placeholder="Ex.: 120 ou S/N"><span class="msg" id="tk-num-m" aria-live="polite"></span></label>
+            <label class="fld c6 need" for="tk-bairro" data-f="tk-bairro"><span>Bairro <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><input id="tk-bairro" ><span class="msg" id="tk-bairro-m" aria-live="polite"></span></label>
+            <label class="fld c6" for="tk-comp" data-f="tk-comp"><span>Complemento ou ponto de referência <span class="mk"><span class="opt">(opcional)</span></span></span><input id="tk-comp" ><span class="msg" id="tk-comp-m" aria-live="polite"></span></label>
+            <label class="chk c6" id="tk-levar-w" hidden><input type="checkbox" id="tk-levar"><span>Pretendo levar o equipamento até a assistência técnica. Neste caso, o endereço é opcional.</span></label>
+          </div></div></div>
+        <div class="stp"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.5 5.5a4 4 0 0 0-5 5L3 17l3 3 6.5-6.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><div class="box"><span class="n">ETAPA 3</span><h2>Informações do problema</h2>
+          <div class="fg">
+            <label class="fld c6 need" for="tk-eq" data-f="tk-eq"><span>Equipamento <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><select id="tk-eq" ><option value="">Selecione o equipamento</option><option>Câmeras e sistemas CFTV</option><option>DVR ou NVR</option><option>Central de alarme</option><option>Motor de portão</option><option>Cerca elétrica</option><option>Interfone ou videoporteiro</option><option>Fechadura eletrônica</option><option>Controlador de acesso</option><option>Rede e internet</option><option>Central telefônica PABX</option><option>Nobreak</option><option>Celular</option><option>Placa eletrônica</option><option>Outros equipamentos</option></select><span class="msg" id="tk-eq-m" aria-live="polite"></span></label>
+            <label class="fld c6" for="tk-mm" data-f="tk-mm"><span>Marca e modelo do equipamento <span class="mk"><span class="opt">(opcional)</span></span></span><input id="tk-mm" placeholder="Ex.: Intelbras MHDX 1004"><span class="msg" id="tk-mm-m" aria-live="polite"></span></label>
+            <label class="fld c6 need" for="tk-def" data-f="tk-def"><span>Relate o defeito <span class="mk"><span class="req" aria-hidden="true">*</span></span></span><textarea id="tk-def" rows="5" placeholder="Ex.: Meu motor de portão parou de funcionar. Quando aperto o controle, ele faz barulho, mas não abre."></textarea><span class="msg" id="tk-def-m" aria-live="polite"></span></label>
+          </div>
+          <p class="tip"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 11l5-3v9l-5-3"/></g></svg><span>Você poderá encaminhar fotos e vídeos do problema diretamente pelo WhatsApp.</span></p>
+        </div></div>
+        <div class="submit">
+          <button class="btn gold shine" type="submit"><svg><use href="#wa"/></svg>Encaminhar chamado pelo WhatsApp</button>
+          <p class="note" id="tk-note" aria-live="polite">Campos com <span style="color:var(--gold2)">*</span> são obrigatórios. O chamado só é enviado depois que você confirmar a mensagem no WhatsApp.</p>
+        </div>
+      </form>
+      <aside class="aside">
+        <div class="ct-card">
+          <p class="status" aria-live="polite"><i></i><span>Verificando horário…</span></p>
+          <h3>Horário de atendimento</h3>
+          <dl class="hours"><dt>Segunda a sexta-feira</dt><dd>das 8h às 18h</dd><dt>Sábado</dt><dd>das 8h às 13h</dd></dl>
+          <p>Você pode encaminhar seu chamado a qualquer momento. Solicitações enviadas fora do horário serão analisadas no próximo período de atendimento.</p>
+        </div>
+        <div class="ct-card">
+          <h3>Prefere falar direto?</h3>
+          <a class="btn wa js-wa" data-msg="Olá, Rematel! Preciso de suporte técnico." href="https://wa.me/551736223333" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>(17) 3622-3333</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><img class="flogo" src="/logo-light-ink.png" alt="Rematel"><strong style="color:#fff">Rematel Telecomunicações Ltda</strong><br>CNPJ 56.228.299/0001-90<br>Jales/SP</div>
+    <div>Segurança eletrônica, telecomunicações e automação.<br>Manutenção, instalação e venda.</div>
+    <div>© 2026 Rematel</div>
+  </div>
+</footer>
+
+<a class="float js-wa" href="https://wa.me/551736223333" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+{
+const WA = '551736223333';
+const ic = {
+  cam:'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l17-5 3 9-17 5z"/><path d="M24 11l4-1M9 19l2 6H4M21 13l2 2"/><circle cx="12" cy="12" r="2"/></g>',
+  alarm:'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z"/><path d="M11 16l4 4 7-8"/></g>',
+  gate:'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 27h26M6 27V9M26 27V9M6 9h20M11 9v18M16 9v18M21 9v18"/><circle cx="26" cy="5" r="2"/></g>',
+  access:'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="16" height="26" rx="3"/><circle cx="16" cy="10" r="3"/><path d="M12 17h0M16 17h0M20 17h0M12 21h0M16 21h0M20 21h0M12 25h8" stroke-width="2.6"/></g>',
+  net:'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="3" width="8" height="6" rx="1"/><rect x="3" y="23" width="8" height="6" rx="1"/><rect x="12" y="23" width="8" height="6" rx="1"/><rect x="21" y="23" width="8" height="6" rx="1"/><path d="M16 9v14M7 23v-6h18v6"/></g>',
+  fix:'<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4a6 6 0 0 0-5 8L5 22a2.5 2.5 0 0 0 4 4l10-10a6 6 0 0 0 8-5l-4 2-3-1-1-3z"/></g>'
+};
+const groups = [
+  {t:'Videomonitoramento e CFTV', i:'cam', m:'videomonitoramento e CFTV', s:['Câmeras analógicas, IP e Wi-Fi','Gravadores DVR e NVR','Monitoramento pelo celular','Locação de sistemas de câmeras','Instalação e manutenção']},
+  {t:'Alarmes e segurança perimetral', i:'alarm', m:'alarmes e segurança perimetral', s:['Centrais de alarme','Sensores de presença','Cercas elétricas','Concertinas e lanças para muros','Manutenção preventiva e corretiva']},
+  {t:'Automação de portões', i:'gate', m:'automação de portões', s:['Motores de portões eletrônicos','Centrais de comando','Controles remotos','Reparo de placas eletrônicas','Instalação e manutenção']},
+  {t:'Controle de acesso e interfonia', i:'access', m:'controle de acesso e interfonia', s:['Fechaduras elétricas e digitais','Interfones e videoporteiros','Controladores de acesso','Reconhecimento facial e biometria','Sistemas condominiais']},
+  {t:'Redes e telecomunicações', i:'net', m:'redes e telecomunicações', s:['Redes cabeadas e Wi-Fi','Cabeamento estruturado','Centrais telefônicas PABX','Enlaces de internet e conectividade','Soluções de automação']},
+  {t:'Assistência técnica especializada', i:'fix', m:'assistência técnica', s:['Conserto de celulares','Reparo de placas eletrônicas','Manutenção de nobreaks','Reparo de centrais de alarme e PABX','Equipamentos de segurança eletrônica']}
+];
+document.getElementById('groups').innerHTML = groups.map(g=>`<article class="g"><span class="ic"><svg viewBox="0 0 32 32" aria-hidden="true">${ic[g.i]}</svg></span><h3>${g.t}</h3><ul>${g.s.map(x=>`<li>${x}</li>`).join('')}</ul><a class="go js-wa" data-msg="Olá, Rematel! Gostaria de um orçamento de ${g.m}." href="https://wa.me/551736223333" target="_blank" rel="noopener">Solicitar orçamento <span aria-hidden="true">→</span></a></article>`).join('');
+for(const a of document.querySelectorAll('.js-wa[data-msg]')) a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(a.dataset.msg);
+document.documentElement.classList.add('js');
+{const els=document.querySelectorAll('.rv,.flow');
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es) if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}},{threshold:.15,rootMargin:'0px 0px -40px 0px'});els.forEach(el=>io.observe(el));setTimeout(()=>els.forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('on')}),1200);}
+ else els.forEach(el=>el.classList.add('on'));}
+const f = document.getElementById('f');
+const $ = id=>document.getElementById(id);
+const COND = {'Conserto de celular':['cel'],'Reparo de placas eletrônicas':['placa'],'Compra de equipamentos e acessórios':['compra'],'Câmeras em comodato':['comodato','end'],'Solicitar visita técnica':['end'],'Instalação de equipamentos':['end'],'Manutenção e reparos':['end']};
+const syncCond = ()=>{
+  const on = COND[$('tipo').value]||[];
+  for(const c of f.querySelectorAll('.cond')){const show=on.includes(c.dataset.for);c.classList.toggle('show',show);c.inert=!show;}
+};
+$('tipo').addEventListener('change',syncCond); syncCond();
+f.addEventListener('submit', e=>{
+  e.preventDefault();
+  const v = id=>$(id).value.trim();
+  const note = $('fnote');
+  note.classList.remove('err');
+  if(!v('nome')){note.textContent='Informe seu nome para continuar.';note.classList.add('err');$('nome').focus();return;}
+  if(!v('tipo')){note.textContent='Selecione o tipo de atendimento.';note.classList.add('err');$('tipo').focus();return;}
+  const on = COND[v('tipo')]||[];
+  const L = ['Olá, Rematel! Gostaria de solicitar atendimento.','','*Nome:* '+v('nome')];
+  if(v('cidade')) L.push('*Cidade:* '+v('cidade'));
+  L.push('*Atendimento:* '+v('tipo'));
+  if(on.includes('cel')){ if(v('marca')) L.push('*Marca:* '+v('marca')); if(v('modelo')) L.push('*Modelo:* '+v('modelo')); if(v('defeito')) L.push('*Defeito:* '+v('defeito')); }
+  if(on.includes('placa') && v('equip')) L.push('*Equipamento:* '+v('equip'));
+  if(on.includes('compra') && v('produto')) L.push('*Produto desejado:* '+v('produto'));
+  if(on.includes('comodato')){ if(v('imovel')) L.push('*Tipo de imóvel:* '+v('imovel')); if(v('qtd')) L.push('*Câmeras (estimativa):* '+v('qtd')); }
+  if(on.includes('end') && v('end')) L.push('*Endereço do serviço:* '+v('end'));
+  if(v('msg')) L.push('*Descrição:* '+v('msg'));
+  const url = 'https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'));
+  const a = document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener'; document.body.appendChild(a); a.click(); a.remove();
+  note.textContent='Abrindo o WhatsApp com a sua mensagem. Ela será enviada somente após sua confirmação.';
+});
+{
+  const sts=[...document.querySelectorAll('.status')];
+  const upd=()=>{
+    let open=false;
+    try{
+      const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+      const m=(+parts.hour)*60+(+parts.minute), d=parts.weekday;
+      if(['Mon','Tue','Wed','Thu','Fri'].includes(d)) open=m>=480&&m<1080;
+      else if(d==='Sat') open=m>=480&&m<780;
+    }catch(_){}
+    for(const st of sts){st.classList.toggle('open',open);st.querySelector('span').textContent=open?'Estamos atendendo':'Fora do horário de atendimento';}
+  };
+  upd(); setInterval(upd,60000);
+}
+
+{
+  const tk=$('tk'), BENCH=['Celular','Placa eletrônica'], ADDR=['tk-rua','tk-num','tk-bairro'];
+  const val=id=>$(id).value.trim();
+  const isBench=()=>BENCH.includes($('tk-eq').value);
+  const addrOptional=()=>isBench()&&$('tk-levar').checked;
+  const setReq=(id,req)=>{const w=tk.querySelector(`[data-f="${id}"]`);w.classList.toggle('need',req);w.querySelector('.mk').innerHTML=req?'<span class="req" aria-hidden="true">*</span>':'<span class="opt">(opcional)</span>';};
+  const sync=()=>{ $('tk-levar-w').hidden=!isBench(); if(!isBench()) $('tk-levar').checked=false; for(const id of ADDR) setReq(id,!addrOptional()); };
+  $('tk-eq').addEventListener('change',sync); $('tk-levar').addEventListener('change',sync); sync();
+  const err=(id,m)=>{ $(id).setAttribute('aria-invalid',m?'true':'false'); $(id+'-m').textContent=m||''; };
+  tk.addEventListener('input',e=>{ if(e.target.id && $(e.target.id+'-m')) err(e.target.id,''); });
+  tk.addEventListener('change',e=>{ if(e.target.id && $(e.target.id+'-m')) err(e.target.id,''); });
+  tk.addEventListener('submit',e=>{
+    e.preventDefault();
+    const need={'tk-nome':'Informe seu nome ou o nome da empresa.','tk-cidade':'Informe a cidade.','tk-eq':'Selecione o equipamento.','tk-def':'Descreva o defeito do equipamento.'};
+    if(!addrOptional()) Object.assign(need,{'tk-rua':'Informe a rua ou avenida.','tk-num':'Informe o número ou S/N.','tk-bairro':'Informe o bairro.'});
+    let first=null;
+    for(const id of Object.keys(need)){ const bad=!val(id); err(id,bad?need[id]:''); if(bad&&!first) first=id; }
+    if(!addrOptional()) for(const id of ADDR) if(!need[id]) err(id,'');
+    const note=$('tk-note');
+    if(first){ note.textContent='Confira os campos destacados antes de encaminhar o chamado.'; note.classList.add('err'); $(first).focus(); return; }
+    note.classList.remove('err');
+    const num=val('tk-num').replace(/^s\s*\/?\s*n$/i,'S/N');
+    const L=['🔧 NOVO CHAMADO TÉCNICO — REMATEL','','Cliente: '+val('tk-nome'),'Cidade: '+val('tk-cidade')];
+    const end=[val('tk-rua'),num].filter(Boolean).join(', ');
+    if(end) L.push('Endereço: '+end);
+    if(val('tk-bairro')) L.push('Bairro: '+val('tk-bairro'));
+    if(val('tk-comp')) L.push('Complemento: '+val('tk-comp'));
+    L.push('Equipamento: '+val('tk-eq'));
+    if(val('tk-mm')) L.push('Marca e modelo: '+val('tk-mm'));
+    if(addrOptional()) L.push('Atendimento: o cliente pretende levar o equipamento até a assistência técnica');
+    L.push('','Defeito relatado:',val('tk-def'),'','Solicitação realizada pelo site da Rematel.');
+    const a=document.createElement('a'); a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n')); a.target='_blank'; a.rel='noopener'; document.body.appendChild(a); a.click(); a.remove();
+    note.textContent='Abrindo o WhatsApp com o seu chamado. Confirme o envio por lá para que ele chegue à nossa equipe.';
+  });
+  const main=document.querySelector('main'), view=$('chamado');
+  const isCh=()=>location.pathname.replace(/\/+$/,'')==='/chamado';
+  if(location.hash==='#chamado' && !isCh()) history.replaceState(null,'','/chamado');
+  document.addEventListener('click',e=>{
+    const a=e.target.closest && e.target.closest('a[href]'); if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||a.target) return;
+    const u=new URL(a.href,location.href); if(u.origin!==location.origin) return;
+    const to=u.pathname.replace(/\/+$/,'')||'/';
+    const here=location.pathname.replace(/\/+$/,'')||'/';
+    if(to==='/chamado' && here!=='/chamado'){ e.preventDefault(); history.pushState(null,'','/chamado'); route(); }
+    else if(to==='/' && here==='/chamado'){ e.preventDefault(); history.pushState(null,'','/'+u.hash); route(); }
+  });
+  addEventListener('popstate',()=>route());
+  const route=()=>{
+    const h=location.hash;
+    const on=isCh()||h==='#chamado';
+    main.hidden=on; view.hidden=!on;
+    document.title=on?'Abrir chamado técnico | Rematel':'Rematel Segurança Eletrônica';
+    if(on){ window.scrollTo(0,0); view.classList.remove('go'); requestAnimationFrame(()=>requestAnimationFrame(()=>view.classList.add('go'))); }
+    else if(h && h.length>1){ const t=document.getElementById(h.slice(1)); if(t) requestAnimationFrame(()=>t.scrollIntoView()); }
+  };
+  addEventListener('hashchange',route); route();
+}
+}
+</script>
+</body>
+</html>
