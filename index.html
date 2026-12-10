@@ -274,6 +274,8 @@ p{margin:0 0 12px}
 .chan li:hover .ci.ring svg{animation:ring .6s ease-in-out 2}
 .chan li:hover .ci.mail svg{animation:lift .5s ease-in-out 2 alternate}
 .chan li:hover .ci.chat svg{animation:pop .5s ease-in-out}
+.chan li:hover .ci.insta svg{animation:pop .5s ease-in-out}
+.fsoc{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);text-decoration:none;margin-bottom:6px;transition:color .3s}.fsoc svg{width:22px;height:22px}.fsoc:hover{color:#fff}
 @keyframes ring{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
 @keyframes lift{to{transform:translateY(-3px)}}
 @keyframes pop{50%{transform:scale(1.2)}}
@@ -665,6 +667,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-bet
           <li><span class="ci chat"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa"/></svg></span><div><small>WhatsApp</small><a class="js-wa" data-msg="Olá, Rematel!" href="https://wa.me/551736223333" target="_blank" rel="noopener">(17) 3622-3333</a></div></li>
           <li><span class="ci ring"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><small>Telefone</small><a href="tel:+551736223333">(17) 3622-3333</a></div></li>
           <li><span class="ci mail"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></svg></span><div><small>E-mail</small><a href="mailto:remateltelecom@gmail.com">remateltelecom@gmail.com</a></div></li>
+          <li><span class="ci insta"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></svg></span><div><small>Instagram</small><a href="https://www.instagram.com/rematel_jales/" target="_blank" rel="noopener">@rematel_jales</a></div></li>
           <li><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></svg></span><div><small>Área de atendimento</small><span class="v">Jales/SP e região</span></div></li>
           <li><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></svg></span><div><small>Horário de funcionamento</small><dl class="hours"><dt>Segunda a sexta-feira</dt><dd>das 8h às 18h</dd><dt>Sábado</dt><dd>das 8h às 13h</dd><dt>Domingo</dt><dd>fechado</dd></dl></div></li>
         </ul>
@@ -755,7 +758,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-bet
   <div class="wrap">
     <div><img class="flogo" src="/logo-light-ink.png" alt="Rematel"><strong style="color:#fff">Rematel Telecomunicações Ltda</strong><br>CNPJ 56.228.299/0001-90<br>Jales/SP</div>
     <div>Segurança eletrônica, telecomunicações e automação.<br>Manutenção, instalação e venda.</div>
-    <div>© 2026 Rematel</div>
+    <div><a class="fsoc" href="https://www.instagram.com/rematel_jales/" target="_blank" rel="noopener" aria-label="Instagram da Rematel"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></svg><span>@rematel_jales</span></a><br>© 2026 Rematel</div>
   </div>
 </footer>
 
