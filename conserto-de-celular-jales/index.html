@@ -11,6 +11,8 @@
 <meta property="og:description" content="Há mais de 40 anos em Jales. Troca de tela e bateria no mesmo dia, orçamento grátis na hora e garantia de até 6 meses. Loja em frente à Catedral.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://remateltelecom.com.br/conserto-de-celular-jales">
+<link rel="preload" as="image" href="/fachada-hero-desktop.webp" media="(min-width: 821px)">
+<link rel="preload" as="image" href="/fachada-hero-mobile.webp" media="(max-width: 820px)">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,14 +76,16 @@ h2 b{font-weight:800;color:var(--gold2)}
 .navcta:hover{background:rgba(212,166,42,.15)}
 
 /* hero */
-.hero{position:relative;overflow:hidden;background:var(--black)}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(212,166,42,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(212,166,42,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 15%,transparent 72%);mask-image:radial-gradient(ellipse at 70% 30%,#000 15%,transparent 72%)}
-.hero::after{content:"";position:absolute;width:760px;height:760px;right:-240px;top:-300px;background:radial-gradient(circle,rgba(212,166,42,.20),transparent 62%);pointer-events:none}
-.hero{padding-block:clamp(48px,8vw,112px)}
+.hero{position:relative;overflow:hidden;background:#0a0908 url(/fachada-hero-desktop.webp) no-repeat right center/cover;padding-block:clamp(56px,8vw,120px)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,8,.92) 0%,rgba(10,9,8,.75) 38%,rgba(10,9,8,0) 62%);pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
+.hero .wrap>div{max-width:640px}
+@media(min-width:821px) and (max-width:1199px){.hero::before{background:linear-gradient(90deg,rgba(10,9,8,.94) 0%,rgba(10,9,8,.8) 50%,rgba(10,9,8,.1) 75%)}.hero .wrap>div{max-width:560px}}
+@media(min-width:821px){.hero{min-height:min(78vh,680px);display:flex;align-items:center}.hero .wrap{width:100%}}
+@media(max-width:820px){.hero{background:#0a0908 url(/fachada-hero-mobile.webp) no-repeat center bottom/100% auto;padding-top:40px;padding-bottom:calc(100vw * 1.1)}.hero::before{background:linear-gradient(180deg,rgba(10,9,8,0) 0,rgba(10,9,8,0) 100%)}.hero .wrap>div{max-width:none}}
 .seal{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 22px;padding:8px 14px;border:1px solid rgba(240,199,94,.55);background:rgba(212,166,42,.08);font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--gold2)}
 .seal i{width:6px;height:6px;border-radius:50%;background:var(--red)}
-.hero h1{font-size:clamp(38px,6vw,72px);line-height:1.02;margin:0 0 22px;font-weight:800;max-width:14em;background:linear-gradient(90deg,#fff 0%,#f6d77a 55%,#d4a62a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1{text-shadow:none;font-size:clamp(38px,6vw,72px);line-height:1.02;margin:0 0 22px;font-weight:800;max-width:14em;background:linear-gradient(90deg,#fff 0%,#f6d77a 55%,#d4a62a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .sub{font-size:clamp(18px,1.8vw,21px);line-height:1.5;color:#efe7d6;max-width:34em;margin-bottom:30px}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 0;padding:22px 0 0;border-top:1px solid var(--line);list-style:none;color:#cfc5b0;font-weight:600}
 .facts li{display:flex;align-items:center;gap:8px}
