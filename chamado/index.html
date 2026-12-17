@@ -1,6 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K4ZG4N52TS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K4ZG4N52TS');
+</script>
+<script>
+  // Evento GA4: clique em qualquer link ou botão de WhatsApp (wa.me)
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href*="wa.me/"]');
+    if (!a) return;
+    gtag('event', 'clique_whatsapp', {
+      page_path: location.pathname,
+      link_url: a.href.split('?')[0]
+    });
+  }, true);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rematel Telecom Jales | Conserto de Celular e Segurança Eletrônica desde 1983</title>
