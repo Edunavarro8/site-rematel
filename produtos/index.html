@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K4ZG4N52TS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K4ZG4N52TS');
+</script>
+<script>
+  // Evento GA4: clique em qualquer link ou botão de WhatsApp (wa.me)
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href*="wa.me/"]');
+    if (!a) return;
+    gtag('event', 'clique_whatsapp', {
+      page_path: location.pathname,
+      link_url: a.href.split('?')[0]
+    });
+  }, true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loja Rematel Telecom em Jales | Motores para portão, câmeras e mais</title>
+<meta name="description" content="Loja em Jales desde 1983. Motores para portão, carregadores originais, câmeras de segurança, alarmes, interfones, nobreaks e acessórios. Av. Francisco Jales, 2527.">
+<style>
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#1d1d1f;background:#fff;line-height:1.5}
+  header{background:#b3121b;color:#fff;padding:28px 20px;text-align:center}
+  header h1{margin:0 0 6px;font-size:28px}
+  header p{margin:0;font-size:17px}
+  .btn{display:inline-block;margin-top:16px;background:#25d366;color:#fff;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:8px}
+  main{max-width:960px;margin:0 auto;padding:24px 20px}
+  .destaque{border:2px solid #b3121b;border-radius:12px;padding:20px;margin-bottom:28px}
+  .destaque h2{margin-top:0;color:#b3121b}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .item{background:#f5f5f7;border-radius:10px;padding:16px}
+  .item h3{margin:0 0 6px;font-size:18px}
+  .item p{margin:0;font-size:15px}
+  footer{background:#1d1d1f;color:#fff;padding:24px 20px;text-align:center;font-size:15px}
+  footer a{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <h1>Rematel Telecom</h1>
+  <p>Loja em Jales desde 1983</p>
+  <a class="btn" href="https://wa.me/551736223333">Pedir orçamento no WhatsApp</a>
+</header>
+<main>
+  <section class="destaque">
+    <h2>Motores para portão</h2>
+    <p>Motores, peças e controles para o seu portão. Venha ver na loja ou peça seu orçamento pelo WhatsApp.</p>
+    <a class="btn" href="https://wa.me/551736223333">Orçamento de motor de portão</a>
+  </section>
+
+  <section class="destaque">
+    <h2>Carregadores originais</h2>
+    <p>Carregadores originais das marcas Samsung, Apple, Motorola e Xiaomi. Venha conferir na loja ou consulte pelo WhatsApp.</p>
+    <p style="font-size:13px;color:#555">A Rematel é uma loja independente que revende esses produtos. Não somos assistência autorizada nem loja oficial das marcas.</p>
+  </section>
+
+  <h2>O que você encontra na loja</h2>
+  <div class="grid">
+    <div class="item"><h3>Câmeras e gravadores</h3><p>Câmeras analógicas, IP e Wi-Fi, DVR, NVR e HD.</p></div>
+    <div class="item"><h3>Alarmes e sensores</h3><p>Para casa e empresa.</p></div>
+    <div class="item"><h3>Controle de acesso</h3><p>Fechaduras elétricas e digitais, interfones e vídeo porteiro.</p></div>
+    <div class="item"><h3>Rede e telefonia</h3><p>Roteadores, switches e PABX.</p></div>
+    <div class="item"><h3>Segurança de perímetro</h3><p>Cerca elétrica e concertina.</p></div>
+    <div class="item"><h3>Energia</h3><p>Nobreaks, fontes e baterias 12V.</p></div>
+    <div class="item"><h3>Cabos e acessórios</h3><p>Cabos, conectores, componentes e peças.</p></div>
+  </div>
+</main>
+<footer>
+  <p><strong>Rematel Telecom</strong> · Av. Francisco Jales, 2527, Centro, Jales/SP · CEP 15700-022</p>
+  <p>WhatsApp <a href="https://wa.me/551736223333">(17) 3622-3333</a> · Instagram @rematel_jales</p>
+  <p><a href="https://remateltelecom.com.br/">Voltar para o site</a></p>
+</footer>
+</body>
+</html>
